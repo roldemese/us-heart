@@ -1,0 +1,59 @@
+%% U.S. military overview (DRAFT, 2026-12-07 PT). Source: orgs.csv
+flowchart TD
+  MIL_POTUS["President of the United States"]
+  MIL_DOW["Department of War"]
+  MIL_OSW["Office of the Secretary of War"]
+  MIL_JCS["Joint Chiefs of Staff"]
+  MIL_JS["Joint Staff"]
+  MIL_NGB["National Guard Bureau"]
+  MIL_DA["Department of the Army"]
+  MIL_DN["Department of the Navy"]
+  MIL_DAF["Department of the Air Force"]
+  MIL_USA["U.S. Army"]
+  MIL_USN["U.S. Navy"]
+  MIL_USMC["U.S. Marine Corps"]
+  MIL_USAF["U.S. Air Force"]
+  MIL_USSF["U.S. Space Force"]
+  MIL_DAG["Defense Agencies"]
+  MIL_FAG["DoW Field Activities"]
+  MIL_DHS["Department of Homeland Security"]
+  MIL_USCG["U.S. Coast Guard"]
+  MIL_COCOM_AFRICOM["U.S. Africa Command"]
+  MIL_COCOM_CENTCOM["U.S. Central Command"]
+  MIL_COCOM_CYBERCOM["U.S. Cyber Command"]
+  MIL_COCOM_EUCOM["U.S. European Command"]
+  MIL_COCOM_PACOM["U.S. Pacific Command"]
+  MIL_COCOM_NORTHCOM["U.S. Northern Command"]
+  MIL_COCOM_SOUTHCOM["U.S. Southern Command"]
+  MIL_COCOM_SPACECOM["U.S. Space Command"]
+  MIL_COCOM_SOCOM["U.S. Special Operations Command"]
+  MIL_COCOM_STRATCOM["U.S. Strategic Command"]
+  MIL_COCOM_TRANSCOM["U.S. Transportation Command"]
+  MIL_POTUS --> MIL_DOW
+  MIL_DOW --> MIL_OSW
+  MIL_DOW --> MIL_JCS
+  MIL_DOW --> MIL_NGB
+  MIL_DOW --> MIL_DA
+  MIL_DOW --> MIL_DN
+  MIL_DOW --> MIL_DAF
+  MIL_DA --> MIL_USA
+  MIL_DN --> MIL_USN
+  MIL_DN --> MIL_USMC
+  MIL_DAF --> MIL_USAF
+  MIL_DAF --> MIL_USSF
+  MIL_DOW --> MIL_DAG
+  MIL_DOW --> MIL_FAG
+  MIL_DHS --> MIL_USCG
+  MIL_DOW --> MIL_COCOM_AFRICOM
+  MIL_DOW --> MIL_COCOM_CENTCOM
+  MIL_DOW --> MIL_COCOM_CYBERCOM
+  MIL_DOW --> MIL_COCOM_EUCOM
+  MIL_DOW --> MIL_COCOM_PACOM
+  MIL_DOW --> MIL_COCOM_NORTHCOM
+  MIL_DOW --> MIL_COCOM_SOUTHCOM
+  MIL_DOW --> MIL_COCOM_SPACECOM
+  MIL_DOW --> MIL_COCOM_SOCOM
+  MIL_DOW --> MIL_COCOM_STRATCOM
+  MIL_DOW --> MIL_COCOM_TRANSCOM
+  MIL_USCG -. "Title 14 s.103: operates as a service in the Navy in war or when the President directs" .-> MIL_DN
+  MIL_DOW -. "operational chain: President -> SecWar -> COCOM commanders (10 U.S.C. 162)" .-> MIL_COCOM_CENTCOM

@@ -1,0 +1,39 @@
+n,file,claim,checked_against,result,notes,checked_date
+1,leaders.csv,Acting Secretary of the Army = Adam R. Telle,army.mil/leaders,OK,raw/redteam/army_leaders.md,2026-12-07
+2,leaders.csv,Under Secretary of the Army = Michael Obadal,army.mil/leaders,OK,raw/redteam/army_leaders.md,2026-12-07
+3,leaders.csv,Chief of Staff of the Army = vacant,army.mil/leaders,OK,Page shows placeholder 'currently vacant position'.,2026-12-07
+4,leaders.csv,VCSA = Gen. Christopher C. LaNeve,army.mil/leaders,OK,,2026-12-07
+5,leaders.csv,SMA = Michael R. Weimer,army.mil/leaders,OK,,2026-12-07
+6,leaders.csv,Acting SecNav = Hung Cao,navy.mil bio 4156165,OK,"Assumed duties Apr. 22, 2026; bio says he was previously Under Secretary (supports USN vacancy row).",2026-12-07
+7,leaders.csv,CSO = Gen. Douglas A. Schiess,spaceforce.mil bio,OK,,2026-12-07
+8,leaders.csv,CMSSF = John F. Bentivegna,spaceforce.mil bio,OK,,2026-12-07
+9,leaders.csv,Commander CFC = Lt. Gen. Gregory J. Gagnon,ussf-cfc bio,OK,,2026-12-07
+10,leaders.csv,Commander S4S/CJFSCC = Lt. Gen. Dennis O. Bythewood,spaceforce.mil S4S page,OK,,2026-12-07
+11,orgs.csv,S4S HQ = Vandenberg SFB,spaceforce.mil S4S page,UNSUPPORTED,S4S page read does not state the HQ.,2026-12-07
+12,leaders.csv,CENTCOM commander = Adm. Brad Cooper,centcom.mil,OK,,2026-12-07
+13,leaders.csv,CENTCOM deputy = Lt. Gen. Patrick D. Frank,centcom.mil,OK,,2026-12-07
+14,leaders.csv,CENTCOM SEL = Fleet Master Chief Lateef N. Compton,centcom.mil,OK,,2026-12-07
+15,leaders.csv,SPACECOM commander = Gen. Stephen N. Whiting,spacecom.mil/Leaders,OK,,2026-12-07
+16,leaders.csv,SPACECOM deputy = Lt. Gen. Richard L. Zellmann,spacecom.mil/Leaders,OK,,2026-12-07
+17,leaders.csv,TRANSCOM commander = Gen. Randall Reed,ustranscom.mil,OK,,2026-12-07
+18,leaders.csv,CJCS = Gen. Dan Caine,jcs.mil bio,OK,,2026-12-07
+19,leaders.csv,CNGB = Gen. Steven S. Nordhaus,nationalguard.mil,OK,,2026-12-07
+20,leaders.csv,VCNGB = Gen. Thomas M. Carden Jr.,nationalguard.mil/VCNGB,OK,,2026-12-07
+21,leaders.csv,Commandant USCG = Adm. Kevin E. Lunday,uscg.mil bio,OK,,2026-12-07
+22,orgs.csv,3rd Infantry Division parent = III Armored Corps (agent),XVIII Airborne Corps page,ERROR,XVIII Airborne Corps page lists 3ID; fixed to XVIII.,2026-12-07
+23,orgs.csv,4th Infantry Division parent = III Armored Corps (agent),III Armored Corps page,UNSUPPORTED,Not on III Corps page; parent set UNVERIFIED.,2026-12-07
+24,orgs.csv,Mission Delta 2 at Peterson SFB under CFC,ussf-cfc fact sheet,UNSUPPORTED,HQ confirmed; parent implied only by the CFC site hosting the page.,2026-12-07
+25,orgs.csv,Space Launch Delta 30 at Vandenberg under SSC,vandenberg.spaceforce.mil,OK,,2026-12-07
+26,orgs.csv,Space Delta 1 at Vandenberg under STARCOM,starcom.spaceforce.mil,OK,,2026-12-07
+27,orgs.csv,U.S. Seventh Fleet at Yokosuka under PACFLT,c7f.navy.mil,UNSUPPORTED,HQ confirmed; parent PACFLT not stated on page.,2026-12-07
+28,orgs.csv,"USCG Northeast District, Boston, under Atlantic Area",atlanticarea.uscg.mil,OK,,2026-12-07
+29,orgs.csv,Fifteenth Air Force at Shaw AFB under ACC,af.mil fact sheet,OK,,2026-12-07
+30,orgs.csv,3rd MAW at MCAS Miramar under I MEF,3rdmaw.marines.mil,OK,,2026-12-07
+31,orgs.csv,I MEF at Camp Pendleton under MARFORPAC,imef.marines.mil/Contact-Us,UNSUPPORTED,Contact page read does not state HQ or parent.,2026-12-07
+32,orgs.csv,Military Sealift Command = TRANSCOM component,ustranscom.mil components,OK,,2026-12-07
+33,orgs.csv,Air Mobility Command = TRANSCOM component,ustranscom.mil components,OK,,2026-12-07
+34,orgs.csv,JECC = TRANSCOM subordinate command,ustranscom.mil components,OK,,2026-12-07
+35,headcounts.csv,"Army active duty 457,313 (Oct 31, 2026)",DMDC PDF,OK,,2026-12-07
+36,headcounts.csv,"Space Force active duty 10,834 (Oct 31, 2026)",DMDC PDF,OK,,2026-12-07
+37,headcounts.csv,"Selected Reserve DoD total 761,238 (Oct 31, 2026)",DMDC PDF,OK,,2026-12-07
+38,headcounts.csv,"FY26 NDAA Space Force end strength 10,400",PL 119-60 sec. 401,OK,,2026-12-07

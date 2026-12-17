@@ -1,0 +1,503 @@
+id,parent_id,name,echelon,service,type,legal_basis,status,parent_check
+MIL-POTUS,,President of the United States (Commander in Chief of the Army and Navy),national command,joint,constitutional_office,"U.S. Const. art. II, sec. 2, cl. 1",VERIFIED,n/a
+MIL-DOW,MIL-POTUS,Department of War (statutory name: Department of Defense),department,joint,executive_department,"10 U.S.C. 111; EO 14347 (Sept. 5, 2025) secondary title",VERIFIED,yes
+MIL-OSW,MIL-DOW,Office of the Secretary of War (OSW; statutory: Office of the Secretary of Defense),department HQ,joint,office,"10 U.S.C. 113, 131",VERIFIED,yes
+MIL-OSW-COO,MIL-OSW,Chief Operating Officer (Deputy Secretary of War),OSW principal staff assistant,joint,osw_component,10 U.S.C. 132,VERIFIED,yes
+MIL-OSW-USW-RE,MIL-OSW,Under Secretary of War for Research and Engineering (Chief Technology Officer),OSW principal staff assistant,joint,osw_component,10 U.S.C. 133a,VERIFIED,yes
+MIL-OSW-USW-AS,MIL-OSW,Under Secretary of War for Acquisition and Sustainment (Chief Acquisition & Sustainment Officer / War Acquisition Executive),OSW principal staff assistant,joint,osw_component,10 U.S.C. 133b,VERIFIED,yes
+MIL-OSW-USW-C,MIL-OSW,Under Secretary of War (Comptroller) / Chief Financial Officer,OSW principal staff assistant,joint,osw_component,10 U.S.C. 135,VERIFIED,yes
+MIL-OSW-USW-PR,MIL-OSW,Under Secretary of War for Personnel and Readiness (Chief Human Capital Officer),OSW principal staff assistant,joint,osw_component,10 U.S.C. 136,VERIFIED,yes
+MIL-OSW-USW-IS,MIL-OSW,Under Secretary of War for Intelligence and Security,OSW principal staff assistant,joint,osw_component,10 U.S.C. 137,VERIFIED,yes
+MIL-OSW-USW-P,MIL-OSW,Under Secretary of War for Policy,OSW principal staff assistant,joint,osw_component,10 U.S.C. 134,VERIFIED,yes
+MIL-OSW-GC,MIL-OSW,General Counsel of the Department of War,OSW principal staff assistant,joint,osw_component,10 U.S.C. 140,VERIFIED,yes
+MIL-OSW-CAPE,MIL-OSW,"Director, Cost Assessment and Program Evaluation",OSW principal staff assistant,joint,osw_component,10 U.S.C. 139a,VERIFIED,yes
+MIL-OSW-IG,MIL-OSW,Inspector General of the Department of War,OSW principal staff assistant,joint,osw_component,10 U.S.C. 141; 5 U.S.C. ch. 4,VERIFIED,yes
+MIL-OSW-DOTE,MIL-OSW,"Director, Operational Test and Evaluation",OSW principal staff assistant,joint,osw_component,10 U.S.C. 139,VERIFIED,yes
+MIL-OSW-CIO,MIL-OSW,Chief Information Officer of the Department of War,OSW principal staff assistant,joint,osw_component,10 U.S.C. 142,VERIFIED,yes
+MIL-OSW-ASW-LA,MIL-OSW,Assistant Secretary of War (Legislative Affairs),OSW principal staff assistant,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-SOLIC,MIL-OSW-USW-P,Assistant Secretary of War (Special Operations and Low Intensity Conflict),OSW principal staff assistant,joint,osw_component,10 U.S.C. 138(b),VERIFIED,yes
+MIL-OSW-ATSW-PCLT,MIL-OSW,"Assistant to the Secretary of War (Privacy, Civil Liberties, and Transparency)",OSW principal staff assistant,joint,osw_component,,VERIFIED,yes
+MIL-OSW-ATSW-PA,MIL-OSW,Assistant to the Secretary of War (Public Affairs),OSW principal staff assistant,joint,osw_component,,VERIFIED,yes
+MIL-OSW-DIU,MIL-OSW,"Director, Defense Innovation Unit",OSW principal staff assistant,joint,osw_component,10 U.S.C. 4127,VERIFIED,yes
+MIL-OSW-SCO,MIL-OSW,"Director, Strategic Capabilities Office",OSW principal staff assistant,joint,osw_component,,VERIFIED,yes
+MIL-OSW-DAM,MIL-OSW,Director of Administration and Management,OSW principal staff assistant,joint,osw_component,,VERIFIED,yes
+MIL-OSW-ASW-A,MIL-OSW,Assistant Secretary of War (Acquisition),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-CT,MIL-OSW,Assistant Secretary of War (Critical Technologies),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-CP,MIL-OSW,Assistant Secretary of War (Cyber Policy),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-EIE,MIL-OSW,"Assistant Secretary of War (Energy, Installations, and Environment)",OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-HA,MIL-OSW-USW-PR,Assistant Secretary of War (Health Affairs),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-HDASA,MIL-OSW,Assistant Secretary of War (Homeland Defense and Americas Security Affairs),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-IPSA,MIL-OSW,Assistant Secretary of War (Indo-Pacific Security Affairs),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-IBP,MIL-OSW,Assistant Secretary of War (Industrial Base Policy),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-IAC,MIL-OSW,Assistant Secretary of War (International Armaments Cooperation),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-ISA,MIL-OSW,Assistant Secretary of War (International Security Affairs),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-MRA,MIL-OSW-USW-PR,Assistant Secretary of War (Manpower and Reserve Affairs),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-MC,MIL-OSW,Assistant Secretary of War (Mission Capabilities),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-NDCBDPP,MIL-OSW,"Assistant Secretary of War (Nuclear Deterrence, Chemical, and Biological Defense Policy and Programs)",OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-R,MIL-OSW-USW-PR,Assistant Secretary of War (Readiness),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-ST,MIL-OSW,Assistant Secretary of War (Science and Technology),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-SP,MIL-OSW,Assistant Secretary of War (Space Policy),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-SPF,MIL-OSW,"Assistant Secretary of War (Strategy, Plans and Forces)",OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-OSW-ASW-S,MIL-OSW,Assistant Secretary of War (Sustainment),OSW assistant secretary,joint,osw_component,10 U.S.C. 138,VERIFIED,yes
+MIL-JCS,MIL-DOW,Joint Chiefs of Staff,joint advisory body,joint,jcs,10 U.S.C. 151,VERIFIED,yes
+MIL-CJCS,MIL-JCS,Chairman of the Joint Chiefs of Staff,joint advisory body,joint,office,10 U.S.C. 152-153,VERIFIED,yes
+MIL-VCJCS,MIL-JCS,Vice Chairman of the Joint Chiefs of Staff,joint advisory body,joint,office,10 U.S.C. 154,VERIFIED,yes
+MIL-SEAC,MIL-CJCS,Senior Enlisted Advisor to the Chairman,senior enlisted,joint,office,,VERIFIED,yes
+MIL-JS,MIL-CJCS,Joint Staff,joint staff,joint,joint_staff,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-DOM,MIL-JS,Directorate of Management,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J1,MIL-JS,J1 | Manpower and Personnel,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J2,MIL-JS,J2 | Joint Staff Intelligence,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J3,MIL-JS,J3 | Operations,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J4,MIL-JS,J4 | Logistics,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J5,MIL-JS,"J5 | Strategy, Plans and Policy",joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J6,MIL-JS,J6 | C4 & Cyber,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J7,MIL-JS,J7 | Joint Force Development,joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J8,MIL-JS,"J8 | Force Structure, Resources & Assessment",joint staff directorate,joint,directorate,10 U.S.C. 155,VERIFIED,yes
+MIL-JS-J5-JCISFA,MIL-JS-J5,Joint Center for International Security Force Assistance (JCISFA),joint staff activity,joint,activity,,VERIFIED,yes
+MIL-NGB,MIL-DOW,National Guard Bureau,joint activity,guard,joint_activity,10 U.S.C. 10501-10503,VERIFIED,yes
+MIL-DA,MIL-DOW,Department of the Army,military department,army,military_department,10 U.S.C. 7011,VERIFIED,yes
+MIL-DN,MIL-DOW,Department of the Navy,military department,navy,military_department,10 U.S.C. 8011,VERIFIED,yes
+MIL-DAF,MIL-DOW,Department of the Air Force,military department,air force,military_department,10 U.S.C. 9011,VERIFIED,yes
+MIL-USA,MIL-DA,U.S. Army,service,army,service,10 U.S.C. 7062,VERIFIED,yes
+MIL-USN,MIL-DN,U.S. Navy,service,navy,service,10 U.S.C. 8062,VERIFIED,yes
+MIL-USMC,MIL-DN,U.S. Marine Corps,service,marine corps,service,10 U.S.C. 8063,VERIFIED,yes
+MIL-USAF,MIL-DAF,U.S. Air Force,service,air force,service,10 U.S.C. 9062,VERIFIED,yes
+MIL-USSF,MIL-DAF,U.S. Space Force,service,space force,service,10 U.S.C. 9081,VERIFIED,yes
+MIL-DHS,,Department of Homeland Security (Coast Guard's department in peacetime),department,coast guard,executive_department,6 U.S.C. 111; 14 U.S.C. 103(a),VERIFIED,n/a
+MIL-USCG,MIL-DHS,U.S. Coast Guard,service,coast guard,service,14 U.S.C. 101-103,VERIFIED,yes
+MIL-USA-AMC,MIL-USA,U.S. Army Materiel Command (AMC),Army command (ACOM),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-T2COM,MIL-USA,U.S. Army Transformation and Training Command (T2COM),Army command (ACOM),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-ARCYBER,MIL-USA,U.S. Army Cyber Command (ARCYBER),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-ARTRANS,MIL-USA,U.S. Army Transportation Command (ARTRANS),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USARCENT,MIL-USA,U.S. Army Central (USARCENT),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USAREUR-AF,MIL-USA,U.S. Army Europe and Africa (USAREUR-AF),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USARPAC,MIL-USA,U.S. Army Pacific (USARPAC),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USASMDC,MIL-USA,U.S. Army Space and Missile Defense Command (USASMDC),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USASOC,MIL-USA,U.S. Army Special Operations Command (USASOC),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USAWHC,MIL-USA,U.S. Army Western Hemisphere Command (USAWHC),Army service component command (ASCC),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-ANC,MIL-USA,Arlington National Cemetery (ANC),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-ATEC,MIL-USA,U.S. Army Test and Evaluation Command (ATEC),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-CHRA,MIL-USA,Civilian Human Resources Agency (CHRA),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-HRC,MIL-USA,U.S. Army Human Resources Command (HRC),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-INSCOM,MIL-USA,U.S. Army Intelligence and Security Command (INSCOM),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-MDW,MIL-USA,U.S. Army Military District of Washington (MDW),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-MEDCOM,MIL-USA,U.S. Army Medical Command (MEDCOM),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-MPSA,MIL-USA,Military Postal Service Agency (MPSA),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USAASC,MIL-USA,U.S. Army Acquisition Support Center (USAASC),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USACE,MIL-USA,U.S. Army Corps of Engineers (USACE),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USACID,MIL-USA,U.S. Army Criminal Investigation Division (USACID),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USAWC,MIL-USA,U.S. Army War College (USAWC),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-USA-USMA,MIL-USA,U.S. Military Academy (USMA),direct reporting unit (DRU),army,command,10 U.S.C. 7013 (Secretary's organizing authority),VERIFIED,yes
+MIL-COCOM-AFRICOM,MIL-DOW,U.S. Africa Command,combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-CENTCOM,MIL-DOW,U.S. Central Command,combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-CYBERCOM,MIL-DOW,U.S. Cyber Command,combatant command,joint,unified_combatant_command (functional),"10 U.S.C. 161, 167b",VERIFIED,yes
+MIL-COCOM-EUCOM,MIL-DOW,U.S. European Command,combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-PACOM,MIL-DOW,U.S. Pacific Command (war.gov label; previously U.S. Indo-Pacific Command),combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-NORTHCOM,MIL-DOW,U.S. Northern Command,combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-SOUTHCOM,MIL-DOW,U.S. Southern Command,combatant command,joint,unified_combatant_command (geographic),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-SPACECOM,MIL-DOW,U.S. Space Command,combatant command,joint,unified_combatant_command (functional),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-SOCOM,MIL-DOW,U.S. Special Operations Command,combatant command,joint,unified_combatant_command (functional),"10 U.S.C. 161, 167",VERIFIED,yes
+MIL-COCOM-STRATCOM,MIL-DOW,U.S. Strategic Command,combatant command,joint,unified_combatant_command (functional),10 U.S.C. 161,VERIFIED,yes
+MIL-COCOM-TRANSCOM,MIL-DOW,U.S. Transportation Command,combatant command,joint,unified_combatant_command (functional),10 U.S.C. 161,VERIFIED,yes
+MIL-DAG,MIL-DOW,"Defense Agencies (18, per 2026 Order of Precedence)",agency group,joint,group,10 U.S.C. 191-193,VERIFIED,yes
+MIL-AG-DARPA,MIL-DAG,Defense Advanced Research Projects Agency (DARPA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DECA,MIL-DAG,Defense Commissary Agency (DeCA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DCAA,MIL-DAG,Defense Contract Audit Agency (DCAA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DCMA,MIL-DAG,Defense Contract Management Agency (DCMA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DCSA,MIL-DAG,Defense Counterintelligence and Security Agency (DCSA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DFAS,MIL-DAG,Defense Finance and Accounting Service (DFAS),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DHA,MIL-DAG,Defense Health Agency (DHA),defense agency,joint,defense_agency,10 U.S.C. 191; 10 U.S.C. 1073c,VERIFIED,yes
+MIL-AG-DISA,MIL-DAG,Defense Information Systems Agency (DISA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DIA,MIL-DAG,Defense Intelligence Agency (DIA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DLSA,MIL-DAG,Defense Legal Services Agency (DLSA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DLA,MIL-DAG,Defense Logistics Agency (DLA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DPAA,MIL-DAG,Defense POW/MIA Accounting Agency (DPAA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DSCA,MIL-DAG,Defense Security Cooperation Agency (DSCA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-DTRA,MIL-DAG,Defense Threat Reduction Agency (DTRA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-MDA,MIL-DAG,Missile Defense Agency (MDA),defense agency,joint,defense_agency,10 U.S.C. 191; 10 U.S.C. 5502,VERIFIED,yes
+MIL-AG-NGA,MIL-DAG,National Geospatial-Intelligence Agency (NGA),defense agency,joint,defense_agency,10 U.S.C. 191; 10 U.S.C. 441,VERIFIED,yes
+MIL-AG-PFPA,MIL-DAG,Pentagon Force Protection Agency (PFPA),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-TSO,MIL-DAG,Technology Support Office (TSO),defense agency,joint,defense_agency,10 U.S.C. 191,VERIFIED,yes
+MIL-AG-NSA,MIL-DAG,National Security Agency/Central Security Service (NSA/CSS),defense intelligence component,joint,defense_agency,50 U.S.C. 3038 (SecWar NIP responsibilities); NSA Act of 1959 (50 U.S.C. 3601 et seq.),VERIFIED,yes
+MIL-AG-NRO,MIL-DAG,National Reconnaissance Office (NRO),defense intelligence component,joint,defense_agency,50 U.S.C. 3038,VERIFIED,yes
+MIL-FAG,MIL-DOW,"DoW Field Activities (10, per 2026 Order of Precedence)",field activity group,joint,group,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-DIU,MIL-FAG,Defense Innovation Unit (DIU),field activity,joint,field_activity,10 U.S.C. 191; 10 U.S.C. 4127,VERIFIED,yes
+MIL-FA-DTIC,MIL-FAG,Defense Technical Information Center (DTIC),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-DTSA,MIL-FAG,Defense Technology Security Administration (DTSA),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-DOWEA,MIL-FAG,DoW Education Activity (DoWEA),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-TRMC,MIL-FAG,DoW Test Resource Management Center (TRMC),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-OLDCC,MIL-FAG,Office of Local Defense Community Cooperation (OLDCC),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-PRMA,MIL-FAG,Personnel Readiness Management Activity (PRMA),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-SCO,MIL-FAG,Strategic Capabilities Office (SCO),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-WMA,MIL-FAG,War Media Activity (WMA),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-FA-WHS,MIL-FAG,Washington Headquarters Services (WHS),field activity,joint,field_activity,10 U.S.C. 191,VERIFIED,yes
+MIL-USSF-CFC,MIL-USSF,U.S. Space Force Combat Forces Command (CFC),field command (FLDCOM),space force,command,10 U.S.C. 9081; 9013 (SecAF organizing authority),VERIFIED,yes
+MIL-USSF-SSC,MIL-USSF,Space Systems Command (SSC),field command (FLDCOM),space force,command,10 U.S.C. 9081; 9013 (SecAF organizing authority),VERIFIED,yes
+MIL-USSF-STARCOM,MIL-USSF,Space Training and Readiness Command (STARCOM),field command (FLDCOM),space force,command,10 U.S.C. 9081; 9013 (SecAF organizing authority),VERIFIED,yes
+MIL-USSF-S4S,MIL-USSF,U.S. Space Forces - Space (S4S),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-SPACEFOR-CENTRAL,MIL-USSF,U.S. Space Forces - Central (SPACEFOR-CENTRAL),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-SPACEFOR-PACIFIC,MIL-USSF,U.S. Space Forces - Indo-Pacific (USSPACEFOR-INDOPAC),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-SPACEFOR-KOR,MIL-USSF-SPACEFOR-PACIFIC,U.S. Space Forces - Korea (SPACEFOR-KOR),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-USSPACEFOR-JPN,MIL-USSF-SPACEFOR-PACIFIC,U.S. Space Forces - Japan (USSPACEFOR-JPN),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-SPACEFOREUR-AF,MIL-USSF,U.S. Space Forces - Europe & Africa (SPACEFOREUR-AF),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-SPACEFOR-NORTH,MIL-USSF,U.S. Space Forces - Northern (SPACEFOR-NORTH),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-USSPACEFOR-SOUTH,MIL-USSF,U.S. Space Forces - Southern (USSPACEFOR-SOUTH),service component field command,space force,service_component,10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands),VERIFIED,yes
+MIL-USSF-MD2,MIL-USSF-CFC,Mission Delta 2 - Space Domain Awareness,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD3,MIL-USSF-CFC,Mission Delta 3 - Space Electromagnetic Warfare,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD4,MIL-USSF-CFC,Mission Delta 4 - Missile Warning & Tracking,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD6,MIL-USSF-CFC,Mission Delta 6 - Cyberspace Warfare,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD8,MIL-USSF-CFC,Mission Delta 8 - Satellite Communications,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD9,MIL-USSF-CFC,Mission Delta 9 - Orbital Warfare,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-MD31,MIL-USSF-CFC,Mission Delta 31 - PNT & SCN Integrated Mission Delta,delta,space force,mission delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SD7,MIL-USSF-CFC,"Space Delta 7 - Intelligence, Surveillance, Reconnaissance & Targeting",delta,space force,space delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SBD1,MIL-USSF-CFC,Space Base Delta 1 - Mission Support,delta,space force,space base delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SBD2,MIL-USSF-CFC,Space Base Delta 2 - Mission Support,delta,space force,space base delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SBD41,MIL-USSF-CFC,Space Base Delta 41 - Mission Support,delta,space force,space base delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SBD3,MIL-USSF-SSC,Space Base Delta 3 - Mission Support Delta,delta,space force,space base delta,10 U.S.C. 9081,UNVERIFIED,unchecked
+MIL-USSF-SLD30,MIL-USSF-SSC,Space Launch Delta 30 - West Coast Launch Range,delta,space force,space launch delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SLD45,MIL-USSF-SSC,Space Launch Delta 45 - East Coast Launch Range,delta,space force,space launch delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SYD80,MIL-USSF-SSC,System Delta 80 - Assured Access to Space,delta,space force,system delta,10 U.S.C. 9081,UNVERIFIED,yes
+MIL-USSF-SYD81,MIL-USSF-SSC,System Delta 81 - Enterprise Infrastructure and Operational Test and Training,delta,space force,system delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SYD84,MIL-USSF-SSC,System Delta 84 - Space-Based Missile Warning & Tracking,delta,space force,system delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SYD85,MIL-USSF-SSC,"System Delta 85 - Battle Management, Command, Control, Communications and Space Intelligence",delta,space force,system delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SYD88,MIL-USSF-SSC,System Delta 88 - Satellite Communications,delta,space force,system delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-SYD89,MIL-USSF-SSC,System Delta 89 - Space Combat Power,delta,space force,system delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SYD810,MIL-USSF-SSC,System Delta 810 - Space-Based Sensing & Targeting,delta,space force,system delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SYD831,MIL-USSF-SSC,"System Delta 831 - Navigation Warfare & Positioning, Navigation and Timing",delta,space force,system delta,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-DEL1,MIL-USSF-STARCOM,Space Delta 1 - Accessions,delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-DEL10,MIL-USSF-STARCOM,Space Delta 10 - Doctrine & Wargaming,delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-DEL11,MIL-USSF-STARCOM,Space Delta 11 - Range & Aggressors,delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-DEL12,MIL-USSF-STARCOM,Space Delta 12 - Test & Evaluation,delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-DEL13,MIL-USSF-STARCOM,Space Delta 13 - Education,delta,space force,space delta,10 U.S.C. 9081,UNVERIFIED,yes
+MIL-USSF-SDA,MIL-USSF,Space Development Agency (SDA),direct reporting unit,space force,dru,10 U.S.C. 9087,VERIFIED,yes
+MIL-USSF-SPACERCO,MIL-USSF,Space Rapid Capabilities Office (SpaceRCO),direct reporting unit,space force,dru,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-SPACESTAFF,MIL-USSF,Office of the Chief of Space Operations (Space Staff),service headquarters,space force,headquarters,10 U.S.C. 9084-9085,VERIFIED,yes
+MIL-USSF-SFELM-NRO,MIL-USSF,Space Force Element to the National Reconnaissance Office (subordinate deltas not mapped),service element,space force,element,10 U.S.C. 9081,UNVERIFIED,implied
+MIL-USSF-DEL5,MIL-USSF-S4S,Space Delta 5 - Combined Space Operations Center (CSpOC),delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USSF-DEL15,MIL-USSF-S4S,Space Delta 15 - National Space Defense Center (NSDC),delta,space force,space delta,10 U.S.C. 9081,VERIFIED,yes
+MIL-USA-FIRST-ARMY,MIL-USA-USAWHC,First Army,numbered army,army,army,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-FIFTH-ARMY,MIL-USA-USAWHC,Fifth Army (U.S. Army North),numbered army,army,army,10 U.S.C. 7013,UNVERIFIED,yes
+MIL-USA-I-CORPS,MIL-USA-USARPAC,I Corps,corps,army,corps,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-III-CORPS,MIL-USA-USAREUR-AF,III Armored Corps,corps,army,corps,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-V-CORPS,MIL-USA-USAREUR-AF,V Corps,corps,army,corps,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USA-XVIII-ABN-CORPS,MIL-USA-USAWHC,XVIII Airborne Corps,corps,army,corps,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-1ST-ARMORED-DIVISION,MIL-USA-III-CORPS,1st Armored Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-1ST-CAVALRY-DIVISION,MIL-USA-III-CORPS,1st Cavalry Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-1ST-INFANTRY-DIVISION,MIL-USA-III-CORPS,1st Infantry Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-2ND-INFANTRY-DIVISION,MIL-USA-EIGHTH-ARMY,2nd Infantry Division,division,army,division,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USA-3RD-INFANTRY-DIVISION,MIL-USA-XVIII-ABN-CORPS,3rd Infantry Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-4TH-INFANTRY-DIVISION,MIL-USA-I-CORPS,4th Infantry Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-7TH-INFANTRY-DIVISION,MIL-USA-I-CORPS,7th Infantry Division,division,army,division,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USA-10TH-MOUNTAIN-DIVISION,MIL-USA-XVIII-ABN-CORPS,10th Mountain Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-11TH-AIRBORNE-DIVISION,MIL-USA-USARPAC,11th Airborne Division,division,army,division,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USA-25TH-INFANTRY-DIVISION,MIL-USA-I-CORPS,25th Infantry Division,division,army,division,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USA-82ND-AIRBORNE-DIVISION,MIL-USA-XVIII-ABN-CORPS,82nd Airborne Division,division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USA-101ST-AIRBORNE-DIVISION,MIL-USA-XVIII-ABN-CORPS,101st Airborne Division (Air Assault),division,army,division,10 U.S.C. 7013,VERIFIED,yes
+MIL-USN-U-S-FLEET-CYBER-COMMAND,MIL-USN,U.S. Fleet Cyber Command (FCC),Echelon II,navy,Echelon_II,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-TENTH-FLEET,MIL-USN-U-S-FLEET-CYBER-COMMAND,U.S. Tenth Fleet,Numbered fleet / operational arm,navy,Numbered_fleet_/_operational_arm,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-INFORMATION-WARFARE-SYSTEMS-COMMAND,MIL-USN,Naval Information Warfare Systems Command (NAVWAR),Systems command,navy,Systems_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-FACILITIES-ENGINEERING-SYSTEMS-COMMAND,MIL-USN,Naval Facilities Engineering Systems Command (NAVFAC),Systems command,navy,Systems_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SUPPLY-SYSTEMS-COMMAND,MIL-USN,Naval Supply Systems Command (NAVSUP),Systems command,navy,Systems_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-AIR-SYSTEMS-COMMAND,MIL-USN,Naval Air Systems Command (NAVAIR),Systems command,navy,Systems_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SEA-SYSTEMS-COMMAND,MIL-USN,Naval Sea Systems Command (NAVSEA),Systems command,navy,Systems_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USMC-U-S-MARINE-CORPS-FORCES-PACIFIC,MIL-USMC,"U.S. Marine Corps Forces, Pacific (MARFORPAC)",Marine Forces command,marine corps,Marine_Forces_command,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-MARINE-FORCES-COMMAND,MIL-USMC,Marine Forces Command (MARFORCOM/FMFLANT),Marine Forces command,marine corps,Marine_Forces_command,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-MARINE-FORCES-RESERVE,MIL-USMC,Marine Forces Reserve (MARFORRES),Marine Forces command,marine corps,Marine_Forces_command,10 U.S.C. 10173,VERIFIED,yes
+MIL-USMC-I-MARINE-EXPEDITIONARY-FORCE,MIL-USMC-U-S-MARINE-CORPS-FORCES-PACIFIC,I Marine Expeditionary Force (I MEF),Marine Expeditionary Force,marine corps,Marine_Expeditionary_Force,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-II-MARINE-EXPEDITIONARY-FORCE,MIL-USMC-MARINE-FORCES-COMMAND,II Marine Expeditionary Force (II MEF),Marine Expeditionary Force,marine corps,Marine_Expeditionary_Force,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-III-MARINE-EXPEDITIONARY-FORCE,MIL-USMC-U-S-MARINE-CORPS-FORCES-PACIFIC,III Marine Expeditionary Force (III MEF),Marine Expeditionary Force,marine corps,Marine_Expeditionary_Force,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-1ST-MARINE-DIVISION,MIL-USMC-I-MARINE-EXPEDITIONARY-FORCE,1st Marine Division,Marine division,marine corps,Marine_division,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-2ND-MARINE-DIVISION,MIL-USMC-II-MARINE-EXPEDITIONARY-FORCE,2nd Marine Division,Marine division,marine corps,Marine_division,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-3RD-MARINE-DIVISION,MIL-USMC-III-MARINE-EXPEDITIONARY-FORCE,3rd Marine Division,Marine division,marine corps,Marine_division,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-4TH-MARINE-DIVISION,MIL-USMC-MARINE-FORCES-RESERVE,4th Marine Division,Marine division,marine corps,Marine_division,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-1ST-MARINE-AIRCRAFT-WING,MIL-USMC-III-MARINE-EXPEDITIONARY-FORCE,1st Marine Aircraft Wing (1st MAW),Marine Aircraft Wing,marine corps,Marine_Aircraft_Wing,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-2ND-MARINE-AIRCRAFT-WING,MIL-USMC-II-MARINE-EXPEDITIONARY-FORCE,2nd Marine Aircraft Wing (2nd MAW),Marine Aircraft Wing,marine corps,Marine_Aircraft_Wing,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-3RD-MARINE-AIRCRAFT-WING,MIL-USMC-I-MARINE-EXPEDITIONARY-FORCE,3rd Marine Aircraft Wing (3rd MAW),Marine Aircraft Wing,marine corps,Marine_Aircraft_Wing,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-4TH-MARINE-AIRCRAFT-WING,MIL-USMC-MARINE-FORCES-RESERVE,4th Marine Aircraft Wing (4th MAW),Marine Aircraft Wing,marine corps,Marine_Aircraft_Wing,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-1ST-MARINE-LOGISTICS-GROUP,MIL-USMC-I-MARINE-EXPEDITIONARY-FORCE,1st Marine Logistics Group (1st MLG),Marine Logistics Group,marine corps,Marine_Logistics_Group,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-2ND-MARINE-LOGISTICS-GROUP,MIL-USMC-II-MARINE-EXPEDITIONARY-FORCE,2nd Marine Logistics Group (2nd MLG),Marine Logistics Group,marine corps,Marine_Logistics_Group,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USMC-3RD-MARINE-LOGISTICS-GROUP,MIL-USMC-III-MARINE-EXPEDITIONARY-FORCE,3rd Marine Logistics Group (3rd MLG),Marine Logistics Group,marine corps,Marine_Logistics_Group,10 U.S.C. 8063,VERIFIED,yes
+MIL-USMC-4TH-MARINE-LOGISTICS-GROUP,MIL-USMC-MARINE-FORCES-RESERVE,4th Marine Logistics Group (4th MLG),Marine Logistics Group,marine corps,Marine_Logistics_Group,10 U.S.C. 8063,UNVERIFIED,implied
+MIL-USAF-AIR-COMBAT-COMMAND,MIL-USAF,Air Combat Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-EDUCATION-AND-TRAINING-COMMAND,MIL-USAF,Air Education and Training Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-MOBILITY-COMMAND,MIL-USAF,Air Mobility Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-FORCE-MATERIEL-COMMAND,MIL-USAF,Air Force Materiel Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,MIL-USAF,Air Force Global Strike Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-FORCE-SPECIAL-OPERATIONS-COMMAND,MIL-USAF,Air Force Special Operations Command,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-AIR-FORCE-RESERVE-COMMAND,MIL-USAF,Air Force Reserve Command,MAJCOM,air force,MAJCOM,10 U.S.C. 10174,VERIFIED,yes
+MIL-USAF-PACIFIC-AIR-FORCES,MIL-USAF,Pacific Air Forces,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-U-S-AIR-FORCES-IN-EUROPE-AIR-FORCES-AFRICA,MIL-USAF,U.S. Air Forces in Europe – Air Forces Africa,MAJCOM,air force,MAJCOM,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-FIRST-AIR-FORCE,MIL-USAF-AIR-COMBAT-COMMAND,First Air Force (AFNORTH and AFSPACE),Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-NINTH-AIR-FORCE,MIL-USAF-AIR-COMBAT-COMMAND,Ninth Air Force (Air Forces Central),Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-TWELFTH-AIR-FORCE,MIL-USAF-AIR-COMBAT-COMMAND,Twelfth Air Force (Air Forces Southern),Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-FIFTEENTH-AIR-FORCE,MIL-USAF-AIR-COMBAT-COMMAND,Fifteenth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-SIXTEENTH-AIR-FORCE,MIL-USAF-AIR-COMBAT-COMMAND,Sixteenth Air Force (Air Forces Cyber),Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-EIGHTEENTH-AIR-FORCE,MIL-USAF-AIR-MOBILITY-COMMAND,Eighteenth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-TWENTY-FIRST-AIR-FORCE,MIL-USAF-AIR-MOBILITY-COMMAND,Twenty-First Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-SECOND-AIR-FORCE,MIL-USAF-AIR-EDUCATION-AND-TRAINING-COMMAND,Second Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",UNVERIFIED,implied
+MIL-USAF-NINETEENTH-AIR-FORCE,MIL-USAF-AIR-EDUCATION-AND-TRAINING-COMMAND,Nineteenth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",UNVERIFIED,implied
+MIL-USAF-THIRD-AIR-FORCE,MIL-USAF-U-S-AIR-FORCES-IN-EUROPE-AIR-FORCES-AFRICA,Third Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-EIGHTH-AIR-FORCE,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,Eighth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-TWENTIETH-AIR-FORCE,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,Twentieth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-FOURTH-AIR-FORCE,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,Fourth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-TENTH-AIR-FORCE,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,Tenth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-TWENTY-SECOND-AIR-FORCE,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,Twenty-Second Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-FIFTH-AIR-FORCE,MIL-USAF-PACIFIC-AIR-FORCES,Fifth Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-SEVENTH-AIR-FORCE,MIL-USAF-PACIFIC-AIR-FORCES,Seventh Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-ELEVENTH-AIR-FORCE,MIL-USAF-PACIFIC-AIR-FORCES,Eleventh Air Force,Numbered Air Force,air force,Numbered_Air_Force,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USA-EIGHTH-ARMY,MIL-USA,Eighth Army,numbered army,army,army,10 U.S.C. 7013,UNVERIFIED,implied
+MIL-USN-U-S-FLEET-FORCES-COMMAND,MIL-USN,U.S. Fleet Forces Command,fleet command,navy,fleet_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-PACIFIC-FLEET,MIL-USN,U.S. Pacific Fleet,fleet command,navy,fleet_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-NAVAL-FORCES-EUROPE-AFRICA,MIL-USN,U.S. Naval Forces Europe-Africa (NAVEUR-NAVAF),fleet command,navy,fleet_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-SECOND-FLEET,MIL-USN-U-S-FLEET-FORCES-COMMAND,U.S. Second Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-THIRD-FLEET,MIL-USN-U-S-PACIFIC-FLEET,U.S. Third Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-FOURTH-FLEET,MIL-USN-NAVSOUTH,U.S. Fourth Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-FIFTH-FLEET,MIL-USN-NAVCENT,U.S. Fifth Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-SIXTH-FLEET,MIL-USN-U-S-NAVAL-FORCES-EUROPE-AFRICA,U.S. Sixth Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-U-S-SEVENTH-FLEET,MIL-USN-U-S-PACIFIC-FLEET,U.S. Seventh Fleet,numbered fleet,navy,numbered_fleet,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SURFACE-FORCES-U-S-PACIFIC-FLEET,MIL-USN-U-S-PACIFIC-FLEET,"Naval Surface Forces, U.S. Pacific Fleet (SURFPAC/CNSP)",type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SURFACE-FORCE-ATLANTIC,MIL-USN-U-S-FLEET-FORCES-COMMAND,Naval Surface Force Atlantic (SURFLANT),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-AIR-FORCES,MIL-USN-U-S-PACIFIC-FLEET,Naval Air Forces (COMNAVAIRFOR),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-AIR-FORCE-ATLANTIC,MIL-USN-U-S-FLEET-FORCES-COMMAND,Naval Air Force Atlantic (COMNAVAIRLANT),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SUBMARINE-FORCES,MIL-USN-U-S-FLEET-FORCES-COMMAND,Naval Submarine Forces (COMSUBFOR),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-SUBMARINE-FORCES-PACIFIC,MIL-USN-U-S-PACIFIC-FLEET,Naval Submarine Forces Pacific (COMSUBPAC),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVY-EXPEDITIONARY-COMBAT-COMMAND,MIL-USN-U-S-FLEET-FORCES-COMMAND,Navy Expeditionary Combat Command (NECC),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVAL-INFORMATION-FORCES,MIL-USN-U-S-FLEET-FORCES-COMMAND,Naval Information Forces (NAVIFOR),type command,navy,type_command,"10 U.S.C. 8013, 8062",VERIFIED,yes
+MIL-USN-NAVCENT,MIL-USN,U.S. Naval Forces Central Command (NAVCENT),fleet command,navy,fleet_command,10 U.S.C. 8013,VERIFIED,yes
+MIL-USCG-ATLANTIC-AREA,MIL-USCG,U.S. Coast Guard Atlantic Area,area,coast guard,area,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-PACIFIC-AREA,MIL-USCG,U.S. Coast Guard Pacific Area,area,coast guard,area,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-NORTHEAST-DISTRICT,MIL-USCG-ATLANTIC-AREA,U.S. Coast Guard Northeast District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-EAST-DISTRICT,MIL-USCG-ATLANTIC-AREA,U.S. Coast Guard East District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-SOUTHEAST-DISTRICT,MIL-USCG-ATLANTIC-AREA,U.S. Coast Guard Southeast District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-HEARTLAND-DISTRICT,MIL-USCG-ATLANTIC-AREA,U.S. Coast Guard Heartland District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-GREAT-LAKES-DISTRICT,MIL-USCG-ATLANTIC-AREA,U.S. Coast Guard Great Lakes District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-SOUTHWEST-DISTRICT,MIL-USCG-PACIFIC-AREA,U.S. Coast Guard Southwest District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-NORTHWEST-DISTRICT,MIL-USCG-PACIFIC-AREA,U.S. Coast Guard Northwest District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-OCEANIA-DISTRICT,MIL-USCG-PACIFIC-AREA,U.S. Coast Guard Oceania District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-ARCTIC-DISTRICT,MIL-USCG-PACIFIC-AREA,U.S. Coast Guard Arctic District,district,coast guard,district,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-DEPUTY-COMMANDANT-FOR-MISSION-SUPPORT,MIL-USCG,Deputy Commandant for Mission Support,headquarters command,coast guard,command,14 U.S.C. 504,VERIFIED,yes
+MIL-USCG-FORCE-READINESS-COMMAND,MIL-USCG-DEPUTY-COMMANDANT-FOR-MISSION-SUPPORT,Force Readiness Command (FORCECOM),headquarters command,coast guard,command,14 U.S.C. 504,VERIFIED,yes
+MIL-USAR-USARC,MIL-USA,U.S. Army Reserve Command (USARC),reserve command,army,reserve_command,10 U.S.C. 10171,VERIFIED,yes
+MIL-USAR-1ST-MISSION-SUPPORT-COMMAND,MIL-USAR-USARC,1st Mission Support Command,reserve major command,army,reserve_command,10 U.S.C. 10171,UNVERIFIED,implied
+MIL-USAR-7TH-MISSION-SUPPORT-COMMAND,MIL-USAR-USARC,7th Mission Support Command,reserve major command,army,reserve_command,10 U.S.C. 10171,UNVERIFIED,implied
+MIL-USAR-9TH-MISSION-SUPPORT-COMMAND,MIL-USAR-USARC,9th Mission Support Command,reserve major command,army,reserve_command,10 U.S.C. 10171,UNVERIFIED,implied
+MIL-USAR-63RD-READINESS-DIVISION,MIL-USAR-USARC,63rd Readiness Division,reserve readiness division,army,reserve_command,10 U.S.C. 10171,VERIFIED,yes
+MIL-USAR-81ST-READINESS-DIVISION,MIL-USAR-USARC,81st Readiness Division,reserve readiness division,army,reserve_command,10 U.S.C. 10171,VERIFIED,yes
+MIL-USAR-88TH-READINESS-DIVISION,MIL-USAR-USARC,88th Readiness Division,reserve readiness division,army,reserve_command,10 U.S.C. 10171,VERIFIED,yes
+MIL-USAR-99TH-READINESS-DIVISION,MIL-USAR-USARC,99th Readiness Division,reserve readiness division,army,reserve_command,10 U.S.C. 10171,VERIFIED,yes
+MIL-USNR-NAVRESFOR,MIL-USN,"Navy Reserve Force (Commander, Navy Reserve Force)",reserve command,navy,reserve_command,10 U.S.C. 10172,VERIFIED,yes
+MIL-NG-JFHQ-ALABAMA,MIL-NGB,Joint Force Headquarters - Alabama National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-ALASKA,MIL-NGB,Joint Force Headquarters - Alaska National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-ARIZONA,MIL-NGB,Joint Force Headquarters - Arizona National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-ARKANSAS,MIL-NGB,Joint Force Headquarters - Arkansas National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-CALIFORNIA,MIL-NGB,Joint Force Headquarters - California National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-COLORADO,MIL-NGB,Joint Force Headquarters - Colorado National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-CONNECTICUT,MIL-NGB,Joint Force Headquarters - Connecticut National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-DELAWARE,MIL-NGB,Joint Force Headquarters - Delaware National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-DISTRICT-OF-COLUMBIA,MIL-NGB,Joint Force Headquarters - District of Columbia National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-FLORIDA,MIL-NGB,Joint Force Headquarters - Florida National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-GEORGIA,MIL-NGB,Joint Force Headquarters - Georgia National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-GUAM,MIL-NGB,Joint Force Headquarters - Guam National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-HAWAII,MIL-NGB,Joint Force Headquarters - Hawaii National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-IDAHO,MIL-NGB,Joint Force Headquarters - Idaho National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-ILLINOIS,MIL-NGB,Joint Force Headquarters - Illinois National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-INDIANA,MIL-NGB,Joint Force Headquarters - Indiana National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-IOWA,MIL-NGB,Joint Force Headquarters - Iowa National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-KANSAS,MIL-NGB,Joint Force Headquarters - Kansas National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-KENTUCKY,MIL-NGB,Joint Force Headquarters - Kentucky National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-LOUISIANA,MIL-NGB,Joint Force Headquarters - Louisiana National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MAINE,MIL-NGB,Joint Force Headquarters - Maine National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MARYLAND,MIL-NGB,Joint Force Headquarters - Maryland National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MASSACHUSETTS,MIL-NGB,Joint Force Headquarters - Massachusetts National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MICHIGAN,MIL-NGB,Joint Force Headquarters - Michigan National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MINNESOTA,MIL-NGB,Joint Force Headquarters - Minnesota National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MISSISSIPPI,MIL-NGB,Joint Force Headquarters - Mississippi National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MISSOURI,MIL-NGB,Joint Force Headquarters - Missouri National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-MONTANA,MIL-NGB,Joint Force Headquarters - Montana National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEBRASKA,MIL-NGB,Joint Force Headquarters - Nebraska National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEVADA,MIL-NGB,Joint Force Headquarters - Nevada National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEW-HAMPSHIRE,MIL-NGB,Joint Force Headquarters - New Hampshire National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEW-JERSEY,MIL-NGB,Joint Force Headquarters - New Jersey National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEW-MEXICO,MIL-NGB,Joint Force Headquarters - New Mexico National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NEW-YORK,MIL-NGB,Joint Force Headquarters - New York National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NORTH-CAROLINA,MIL-NGB,Joint Force Headquarters - North Carolina National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-NORTH-DAKOTA,MIL-NGB,Joint Force Headquarters - North Dakota National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-OHIO,MIL-NGB,Joint Force Headquarters - Ohio National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-OKLAHOMA,MIL-NGB,Joint Force Headquarters - Oklahoma National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-OREGON,MIL-NGB,Joint Force Headquarters - Oregon National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-PENNSYLVANIA,MIL-NGB,Joint Force Headquarters - Pennsylvania National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-PUERTO-RICO,MIL-NGB,Joint Force Headquarters - Puerto Rico National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-RHODE-ISLAND,MIL-NGB,Joint Force Headquarters - Rhode Island National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-SOUTH-CAROLINA,MIL-NGB,Joint Force Headquarters - South Carolina National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-SOUTH-DAKOTA,MIL-NGB,Joint Force Headquarters - South Dakota National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-TENNESSEE,MIL-NGB,Joint Force Headquarters - Tennessee National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-TEXAS,MIL-NGB,Joint Force Headquarters - Texas National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-UTAH,MIL-NGB,Joint Force Headquarters - Utah National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-VERMONT,MIL-NGB,Joint Force Headquarters - Vermont National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-VIRGIN-ISLANDS,MIL-NGB,Joint Force Headquarters - Virgin Islands National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-VIRGINIA,MIL-NGB,Joint Force Headquarters - Virginia National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-WASHINGTON,MIL-NGB,Joint Force Headquarters - Washington National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-WEST-VIRGINIA,MIL-NGB,Joint Force Headquarters - West Virginia National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-WISCONSIN,MIL-NGB,Joint Force Headquarters - Wisconsin National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NG-JFHQ-WYOMING,MIL-NGB,Joint Force Headquarters - Wyoming National Guard,state joint force headquarters,guard,jfhq,"32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503",VERIFIED,yes
+MIL-NGB-AIR-NATIONAL-GUARD,MIL-NGB,Air National Guard (NGB directorate),NGB directorate,guard,directorate,10 U.S.C. 10506,VERIFIED,yes
+MIL-NGB-ARMY-NATIONAL-GUARD,MIL-NGB,Army National Guard (NGB directorate),NGB directorate,guard,directorate,10 U.S.C. 10506,VERIFIED,yes
+MIL-RC-ARNGUS,MIL-USA,Army National Guard of the United States (reserve component),reserve component,army,reserve_component,"10 U.S.C. 10101, 10105",VERIFIED,yes
+MIL-RC-USAR,MIL-USA,Army Reserve (reserve component),reserve component,army,reserve_component,"10 U.S.C. 10101, 10104",VERIFIED,yes
+MIL-RC-USNR,MIL-USN,Navy Reserve (reserve component),reserve component,navy,reserve_component,"10 U.S.C. 10101, 10108",VERIFIED,yes
+MIL-RC-USMCR,MIL-USMC,Marine Corps Reserve (reserve component),reserve component,marine corps,reserve_component,"10 U.S.C. 10101, 10109",VERIFIED,yes
+MIL-RC-ANGUS,MIL-USAF,Air National Guard of the United States (reserve component),reserve component,air force,reserve_component,"10 U.S.C. 10101, 10111",VERIFIED,yes
+MIL-RC-USAFR,MIL-USAF,Air Force Reserve (reserve component),reserve component,air force,reserve_component,"10 U.S.C. 10101, 10110",VERIFIED,yes
+MIL-RC-USCGR,MIL-USCG,Coast Guard Reserve (reserve component),reserve component,coast guard,reserve_component,10 U.S.C. 10101(7),VERIFIED,yes
+MIL-GEN-ARMY-BDE,MIL-USA,Army brigade / brigade combat team (generic echelon; units not itemized this round),generic echelon,army,generic,,UNVERIFIED,unchecked
+MIL-GEN-ARMY-BN,MIL-GEN-ARMY-BDE,Army battalion (generic echelon),generic echelon,army,generic,,UNVERIFIED,unchecked
+MIL-GEN-NAVY-CSG,MIL-USN,Carrier strike group / expeditionary strike group (generic echelon; assignments not mapped on OPSEC line),generic echelon,navy,generic,,UNVERIFIED,unchecked
+MIL-GEN-USAF-WING,MIL-USAF,Air Force wing -> group -> squadron (generic echelon; wings not itemized this round),generic echelon,air force,generic,,UNVERIFIED,unchecked
+MIL-GEN-USSF-SQ,MIL-USSF,Space Force squadron (generic echelon under deltas; squadrons not itemized this round),generic echelon,space force,generic,,UNVERIFIED,unchecked
+MIL-GEN-USMC-REG,MIL-USMC,Marine regiment / group -> battalion / squadron (generic echelon),generic echelon,marine corps,generic,,UNVERIFIED,unchecked
+MIL-GEN-USCG-SECTOR,MIL-USCG,Coast Guard sector / air station / cutter (generic echelon; not itemized),generic echelon,coast guard,generic,,UNVERIFIED,unchecked
+MIL-COCOM-AFRICOM-CJTF-HOA,MIL-COCOM-AFRICOM,Combined Joint Task Force-Horn of Africa (CJTF-HOA),joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-USA-SETAF-AF,MIL-USA-USAREUR-AF,"U.S. Army Southern European Task Force, Africa (SETAF-AF)",COCOM service component,army,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-USMC-MARFOREURAF,MIL-USMC,U.S. Marine Corps Forces Europe and Africa (MARFOREUR/AF),COCOM service component,marine corps,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-COCOM-AFRICOM-SOCAFRICA,MIL-COCOM-AFRICOM,U.S. Special Operations Command Africa (SOCAFRICA),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",UNVERIFIED,yes
+MIL-COCOM-EUCOM-SOCEUR,MIL-COCOM-EUCOM,U.S. Special Operations Command Europe (SOCEUR),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-NORTHCOM-SOCNORTH,MIL-COCOM-NORTHCOM,U.S. Special Operations Command North (SOCNORTH),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-NORTHCOM-JTF-CS,MIL-COCOM-NORTHCOM,Joint Task Force Civil Support (JTF-CS),joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-NORTHCOM-JTF-N,MIL-COCOM-NORTHCOM,Joint Task Force North (JTF-N),joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-NORTHCOM-JTF-NCR,MIL-COCOM-NORTHCOM,Joint Task Force - National Capital Region (JTF-NCR),joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-NORTHCOM-JTF-GOLD,MIL-COCOM-NORTHCOM,Joint Task Force - Gold,joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-NORAD,MIL-COCOM-NORTHCOM,North American Aerospace Defense Command (NORAD) - binational U.S.-Canada command,binational command,joint,binational_command,NORAD Agreement (treaty-level executive agreement; text not cross-referenced this round),VERIFIED,yes
+MIL-COCOM-PACOM-USFK,MIL-COCOM-PACOM,U.S. Forces Korea (USFK),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-PACOM-USFJ,MIL-COCOM-PACOM,U.S. Forces Japan (USFJ),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-PACOM-SOCPAC,MIL-COCOM-PACOM,Special Operations Command Pacific (SOCPAC),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-PACOM-JIATF-WEST,MIL-COCOM-PACOM,Joint Interagency Task Force West (JIATF West),joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-PACOM-JTF-MICRONESIA,MIL-COCOM-PACOM,Joint Task Force-Micronesia,joint task force,joint,jtf,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-PACOM-JTF-RED-HILL,MIL-COCOM-PACOM,Joint Task Force - Red Hill,joint task force,joint,jtf,"10 U.S.C. 161, 164",UNVERIFIED,yes
+MIL-USMC-MARFORCYBER,MIL-USMC,Marine Corps Forces Cyberspace Command (MARFORCYBER),COCOM service component,marine corps,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-COCOM-CYBERCOM-CNMF,MIL-COCOM-CYBERCOM,Cyber National Mission Force (CNMF),subordinate command,joint,subordinate_command,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-COCOM-CYBERCOM-DCDC,MIL-COCOM-CYBERCOM,Department of Defense Cyber Defense Command (DCDC; formerly JFHQ-DODIN),subordinate command,joint,subordinate_command,"10 U.S.C. 161, 164",VERIFIED,yes
+MIL-USN-NSW,MIL-USN,Naval Special Warfare Command (NSW),COCOM service component,navy,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-USMC-MARSOC,MIL-USMC,Marine Forces Special Operations Command (MARSOC),COCOM service component,marine corps,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-USSF-SPACEFOR-SOC,MIL-USSF,U.S. Space Forces Special Operations Command (SPACEFOR-SOC),COCOM service component,space force,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-COCOM-SOCOM-JSOC,MIL-COCOM-SOCOM,Joint Special Operations Command (JSOC),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-USMC-MARFORSPACE,MIL-USMC,Marine Corps Forces Space Command (MARFORSPACE),COCOM service component,marine corps,service_component,10 U.S.C. 162,UNVERIFIED,implied
+MIL-USN-NAVSPACE,MIL-USN,Navy Space Command,COCOM service component,navy,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-USN-MSC,MIL-USN-U-S-FLEET-FORCES-COMMAND,Military Sealift Command (MSC),COCOM service component,navy,service_component,10 U.S.C. 162,VERIFIED,yes
+MIL-COCOM-TRANSCOM-JECC,MIL-COCOM-TRANSCOM,Joint Enabling Capabilities Command (JECC),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",UNVERIFIED,implied
+MIL-USN-NAVSOUTH,MIL-USN,U.S. Naval Forces Southern Command (NAVSOUTH),fleet command,navy,fleet_command,10 U.S.C. 8013,VERIFIED,yes
+MIL-USMC-MARCENT,MIL-USMC,"U.S. Marine Corps Forces, Central Command (MARCENT)",Marine Forces command,marine corps,Marine_Forces_command,10 U.S.C. 162; 10 U.S.C. 8063,VERIFIED,yes
+MIL-COCOM-SOCOM-SOCCENT,MIL-COCOM-SOCOM,U.S. Special Operations Command Central (SOCCENT),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-SOCOM-SOCSOUTH,MIL-COCOM-SOCOM,U.S. Special Operations Command South (SOCSOUTH),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-COCOM-SOCOM-SOCKOR,MIL-COCOM-SOCOM,U.S. Special Operations Command Korea (SOCKOR),subordinate unified command,joint,subunified_command,"10 U.S.C. 161, 164 (sub-unified per UCP)",VERIFIED,yes
+MIL-USMC-MARFORSOUTH,MIL-USMC,"U.S. Marine Corps Forces, Southern Command (MARFORSOUTH)",Marine Forces command,marine corps,Marine_Forces_command,10 U.S.C. 162; 10 U.S.C. 8063,UNVERIFIED,unchecked
+MIL-JTF-BRAVO,MIL-COCOM-SOUTHCOM,Joint Task Force-Bravo (JTF-Bravo),joint task force,joint,joint_task_force,"10 U.S.C. 161, 164",UNVERIFIED,implied
+MIL-JTF-GUANTANAMO,MIL-COCOM-SOUTHCOM,Joint Task Force Guantanamo (JTF-GTMO),joint task force,joint,joint_task_force,"10 U.S.C. 161, 164",UNVERIFIED,implied
+MIL-JIATF-SOUTH,MIL-COCOM-SOUTHCOM,Joint Interagency Task Force South (JIATF-South),joint task force,joint,joint_task_force,"10 U.S.C. 161, 164",UNVERIFIED,implied
+MIL-USA-3RD-CORPS-SUSTAINMENT-COMMAND-NC,MIL-USA-XVIII-ABN-CORPS,3rd Corps Sustainment Command,sustainment command,army,sustainment_command,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-16TH-MILITARY-POLICE-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,16th Military Police Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-18TH-FIELD-ARTILLERY-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,18th Field Artillery Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-20TH-ENGINEER-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,20th Engineer Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-35TH-SIGNAL-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,35th Signal Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-44TH-MEDICAL-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,44th Medical Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-525TH-MILITARY-INTELLIGENCE-BRIGADE-NC,MIL-USA-XVIII-ABN-CORPS,525th Military Intelligence Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-13TH-ARMORED-CORPS-SUSTAINMENT-COMMAND-TX,MIL-USA-III-CORPS,13th Armored Corps Sustainment Command,sustainment command,army,sustainment_command,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-36TH-ENGINEER-BRIGADE-TX,MIL-USA-III-CORPS,36th Engineer Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-504TH-MILITARY-INTELLIGENCE-BRIGADE-TX,MIL-USA-III-CORPS,504th Military Intelligence Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-3D-CAVALRY-REGIMENT-TX,MIL-USA-III-CORPS,3d Cavalry Regiment,regiment,army,regiment,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-89TH-MILITARY-POLICE-BRIGADE-TX,MIL-USA-III-CORPS,89th Military Police Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-11TH-CORPS-SIGNAL-BRIGADE-TX,MIL-USA-III-CORPS,11th Corps Signal Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-1ST-MEDICAL-BRIGADE-TX,MIL-USA-III-CORPS,1st Medical Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USA-75TH-FIELD-ARTILLERY-BRIGADE-OK,MIL-USA-III-CORPS,75th Field Artillery Brigade,brigade,army,brigade,10 U.S.C. 7013 (Secretary of the Army organizing authority),VERIFIED,yes
+MIL-USAF-WING-53RD-WING,MIL-USAF-AIR-COMBAT-COMMAND,53rd Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-57TH-WING,MIL-USAF-AIR-COMBAT-COMMAND,57th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-99TH-AIR-BASE-WING,MIL-USAF-AIR-COMBAT-COMMAND,99th Air Base Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-350TH-SPECTRUM-WARFARE-WING,MIL-USAF-AIR-COMBAT-COMMAND,350th Spectrum Warfare Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-505TH-COMMAND-AND-CONTROL-WING,MIL-USAF-AIR-COMBAT-COMMAND,505th Command and Control Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-1ST-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,1st Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-4TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,4th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-20TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,20th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-23D-WING,MIL-USAF-AIR-COMBAT-COMMAND,23d Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-25TH-ATTACK-WING,MIL-USAF-AIR-COMBAT-COMMAND,25th Attack Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-33RD-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,33rd Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-49TH-WING,MIL-USAF-AIR-COMBAT-COMMAND,49th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-56TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,56th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-93D-AIR-GROUND-OPERATIONS-WING,MIL-USAF-AIR-COMBAT-COMMAND,93d Air Ground Operations Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-325TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,325th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-355TH-WING,MIL-USAF-AIR-COMBAT-COMMAND,355th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-366TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,366th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-388TH-FIGHTER-WING,MIL-USAF-AIR-COMBAT-COMMAND,388th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-432D-WING,MIL-USAF-AIR-COMBAT-COMMAND,432d Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-461ST-WING,MIL-USAF-AIR-COMBAT-COMMAND,461st Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-552D-AIR-CONTROL-WING,MIL-USAF-AIR-COMBAT-COMMAND,552d Air Control Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-633D-AIR-BASE-WING,MIL-USAF-AIR-COMBAT-COMMAND,633d Air Base Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-9TH-RECONNAISSANCE-WING,MIL-USAF-AIR-COMBAT-COMMAND,9th Reconnaissance Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-55TH-WING,MIL-USAF-AIR-COMBAT-COMMAND,55th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-67TH-CYBERSPACE-WING,MIL-USAF-AIR-COMBAT-COMMAND,67th Cyberspace Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-70TH-ISR-WING,MIL-USAF-AIR-COMBAT-COMMAND,70th ISR Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-319TH-RECONNAISSANCE-WING,MIL-USAF-AIR-COMBAT-COMMAND,319th Reconnaissance Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-363D-ISR-WING,MIL-USAF-AIR-COMBAT-COMMAND,363D ISR Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-480TH-ISR-WING,MIL-USAF-AIR-COMBAT-COMMAND,480th ISR Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-557TH-WEATHER-WING,MIL-USAF-AIR-COMBAT-COMMAND,557th Weather Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-688TH-CYBER-WING,MIL-USAF-AIR-COMBAT-COMMAND,688th Cyber Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-87TH-AIR-BASE-WING,MIL-USAF-AIR-MOBILITY-COMMAND,87th Air Base Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-628TH-AIR-BASE-WING,MIL-USAF-AIR-MOBILITY-COMMAND,628th Air Base Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-60TH-AIR-MOBILITY-WING,MIL-USAF-AIR-MOBILITY-COMMAND,60th Air Mobility Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-305TH-AIR-MOBILITY-WING,MIL-USAF-AIR-MOBILITY-COMMAND,305th Air Mobility Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-375TH-AIR-MOBILITY-WING,MIL-USAF-AIR-MOBILITY-COMMAND,375th Air Mobility Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-515TH-AIR-MOBILITY-OPERATIONS-WING,MIL-USAF-AIR-MOBILITY-COMMAND,515th Air Mobility Operations Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-19TH-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,19th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-62ND-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,62nd Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-89TH-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,89th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-317TH-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,317th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-436TH-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,436th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-437TH-AIRLIFT-WING,MIL-USAF-AIR-MOBILITY-COMMAND,437th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-6TH-AIR-REFUELING-WING,MIL-USAF-AIR-MOBILITY-COMMAND,6th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-22ND-AIR-REFUELING-WING,MIL-USAF-AIR-MOBILITY-COMMAND,22nd Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-92ND-AIR-REFUELING-WING,MIL-USAF-AIR-MOBILITY-COMMAND,92nd Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-621ST-CONTINGENCY-RESPONSE-WING,MIL-USAF-AIR-MOBILITY-COMMAND,621st Contingency Response Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-2ND-BOMB-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,2nd Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-5TH-BOMB-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,5th Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-7TH-BOMB-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,7th Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-28TH-BOMB-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,28th Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-509TH-BOMB-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,509th Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-95TH-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,95th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-90TH-MISSILE-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,90th Missile Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-91ST-MISSILE-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,91st Missile Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-341ST-MISSILE-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,341st Missile Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-377TH-AIR-BASE-WING,MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND,377th Air Base Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-315TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,315th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-349TH-AIR-MOBILITY-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,349th Air Mobility Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-433RD-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,433rd Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-434TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,434th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-439TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,439th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-445TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,445th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-446TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,446th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-452ND-AIR-MOBILITY-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,452nd Air Mobility Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-459TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,459th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-507TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,507th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-512TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,512th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-514TH-AIR-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,514th Air Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-911TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,911th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-914TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,914th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-916TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,916th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-927TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,927th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-931ST-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,931st Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-940TH-AIR-REFUELING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,940th Air Refueling Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-94TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,94th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-302ND-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,302nd Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-403RD-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,403rd Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-908TH-FLYING-TRAINING-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,908th Flying Training Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-910TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,910th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-932ND-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,932nd Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-934TH-AIRLIFT-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,934th Airlift Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-301ST-FIGHTER-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,301st Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-307TH-BOMB-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,307th Bomb Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-419TH-FIGHTER-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,419th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-442ND-FIGHTER-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,442nd Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-482ND-FIGHTER-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,482nd Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-919TH-SPECIAL-OPERATIONS-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,919th Special Operations Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-920TH-RESCUE-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,920th Rescue Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-926TH-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,926th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-940TH-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,940th Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-944TH-FIGHTER-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,944th Fighter Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes
+MIL-USAF-WING-960TH-CYBERSPACE-WING,MIL-USAF-AIR-FORCE-RESERVE-COMMAND,960th Cyberspace Wing,wing,air force,wing,"10 U.S.C. 9013, 9062",VERIFIED,yes

@@ -1,0 +1,40 @@
+{
+ "orgs": 503,
+ "leaders": 105,
+ "installations": 583,
+ "headcounts": 35,
+ "legal_backbone": 124,
+ "orgs_unverified": 102,
+ "leaders_unverified": 10,
+ "installations_unverified": 0,
+ "headcounts_unverified": 1,
+ "legal_unverified": 0,
+ "orgs_parent_check": {
+  "n/a": 2,
+  "yes": 402,
+  "unchecked": 97,
+  "no": 2
+ },
+ "orgs_by_method": {
+  "direct-read": 268,
+  "indexed-copy": 16,
+  "agent-read": 204,
+  "discovery-only": 8,
+  "statute": 7
+ },
+ "leaders_named": 79,
+ "crosswalk_rows": 807,
+ "registry_active": 1350,
+ "registry_retired": 806,
+ "ng_armory_rollup_rows": 51,
+ "guard_sites_rolled": 172,
+ "wings_added": 93,
+ "army_units_added": 15,
+ "parent_checks_failed": [],
+ "wings_skipped": [
+  [
+   "521st Air Mobility Operations Wing",
+   "Ramstein Air Base, Germany"
+  ]
+ ]
+}

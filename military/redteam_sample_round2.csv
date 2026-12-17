@@ -1,0 +1,43 @@
+n,file,record_id,claim,checked_against,result,notes,checked_date
+1,leaders.csv,MIL-S-DA-SECRETARY-OF-THE-ARMY,Acting Secretary of the Army = Adam R. Telle,raw/redteam/army_leaders.md,OK,,2026-12-07
+2,leaders.csv,MIL-S-DA-CHIEF-OF-STAFF-OF-THE-ARMY,CSA seat vacant (LaNeve performing duties),raw/redteam/army_leaders.md,OK,,2026-12-07
+3,leaders.csv,MIL-S-COCOM-NORTHCOM-COMMANDER,NORTHCOM commander = Gregory M. Guillot,raw/cocom/northcom.md,OK,,2026-12-07
+4,leaders.csv,MIL-S-COCOM-SOUTHCOM-COMMANDER,SOUTHCOM commander = Francis L. Donovan,"raw/cocom/southcom.md,raw/cocom/southcom_about.md",OK,,2026-12-07
+5,leaders.csv,MIL-S-COCOM-SPACECOM-SENIOR-ENLISTED-LEADER,"SPACECOM SEL = Jacob C. Simmons (name dated, office keyed)",raw/r2/simmons_search.json,OK,bio URL from the Fellowship returned 404 on 2026-12-07; record re-pointed to spacecom.mil imagery page + 2026-08-03 article,2026-12-07
+6,leaders.csv,MIL-S-DN-SECRETARY-OF-THE-NAVY,SecNav seat: Hung Cao acting,raw/r2/pn_cao.md,OK,,2026-12-07
+7,leaders.csv,MIL-S-DN-UNDER-SECRETARY-OF-THE-NAVY,Under Secretary seat incumbent = Hung Cao (same person id),raw/r2/pn_cao.md,OK,,2026-12-07
+8,leaders.csv,MIL-S-DN-UNDER-SECRETARY-OF-THE-NAVY-PTDO,"Toti PTDO, row UNVERIFIED (sources disagree)","raw/r2/pn_toti.md,raw/r2/usni_dec2.md",OK,,2026-12-07
+9,leaders.csv,MIL-S-JS-J5-DIRECTOR-FOR-STRATEGY-PLANS-AND-POLICY,J5 row vacant and UNVERIFIED,"raw/jcs_directorates.md,raw/jcs_leadership.md,raw/jcs_leadership2.md",UNSUPPORTED,no saved official page names the J5 seat holder or a vacancy (indexed-copy only); row is UNVERIFIED by design,2026-12-07
+10,leaders.csv,MIL-S-OSW-SECRETARY-OF-DEFENSE,"Secretary of Defense seat, secondary title Secretary of War",raw/osw.md,OK,,2026-12-07
+11,leaders.csv,MIL-S-NGB-CHIEF-NATIONAL-GUARD-BUREAU,CNGB = Steven S. Nordhaus,raw/redteam/ng_lead.md,OK,,2026-12-07
+12,leaders.csv,MIL-S-COCOM-EUCOM-COMMANDER,EUCOM commander in COCOM seat table,raw/cocom/eucom_cdr.md,OK,,2026-12-07
+13,leaders.csv,MIL-S-COCOM-AFRICOM-COMMANDER,AFRICOM commander named,raw/cocom/africom_cdr.md,OK,,2026-12-07
+14,leaders.csv,MIL-S-COCOM-SOCOM-COMMANDER,SOCOM commander named,raw/cocom/socom_cdr.md,OK,,2026-12-07
+15,orgs.csv,MIL-USN-NAVY-EXPEDITIONARY-COMBAT-COMMAND,"NECC parent = USFF (OPNAVINST 5400.45B, official)",raw/pc/sndlb.md,OK,"SNDL Ref B, OPNAVINST 5400.45B",2026-12-07
+16,orgs.csv,MIL-USN-U-S-FOURTH-FLEET,4th Fleet parent = NAVSOUTH,"raw/pc/c4f.md,raw/pc/sndlb.md",OK,,2026-12-07
+17,orgs.csv,MIL-USSF-DEL5,Space Delta 5 under S4S,raw/r2/s4s_units.md,OK,,2026-12-07
+18,orgs.csv,MIL-USSF-DEL15,Space Delta 15 under S4S,raw/r2/s4s_units.md,OK,,2026-12-07
+19,orgs.csv,MIL-USSF-DEL13,Space Delta 13 HQ UNVERIFIED (interim director note),raw/r2/del13.md,OK,,2026-12-07
+20,orgs.csv,MIL-USSF-SYD80,System Delta 80 subtitle UNVERIFIED,raw/pc/ssc_org.md,OK,ssc_org page did not load (stays unchecked) [record-state check: no page evidence expected],2026-12-07
+21,orgs.csv,MIL-USSF-MD2,Mission Delta 2 under CFC,raw/pc/cfc_fs.md,OK,,2026-12-07
+22,orgs.csv,MIL-USA-82ND-AIRBORNE-DIVISION,82nd Airborne under XVIII Airborne Corps,raw/army_xviii.md,OK,,2026-12-07
+23,orgs.csv,MIL-USA-1ST-CAVALRY-DIVISION,1st Cavalry Division under III Armored Corps,raw/army_iiicorps.md,OK,,2026-12-07
+24,orgs.csv,MIL-USA-4TH-INFANTRY-DIVISION,"4th ID parent not confirmed (UNVERIFIED, parent_check=no)",raw/army_iiicorps.md,OK,negative check: the III Corps page read does not list the 4th ID [record-state check: no page evidence expected],2026-12-07
+25,orgs.csv,MIL-USAF-FIFTEENTH-AIR-FORCE,Fifteenth Air Force under ACC,"raw/pc/acc.md,raw/redteam/af15.md",OK,,2026-12-07
+26,orgs.csv,MIL-USAF-TWENTY-FIRST-AIR-FORCE,Twenty-First Air Force under AMC,raw/pc/amc.md,OK,,2026-12-07
+27,orgs.csv,MIL-USAF-WING-4TH-FIGHTER-WING,4th Fighter Wing under ACC,raw/pc/acc.md,OK,,2026-12-07
+28,orgs.csv,MIL-USAF-WING-934TH-AIRLIFT-WING,934th Airlift Wing under AFRC,raw/pc/afrc.md,OK,,2026-12-07
+29,orgs.csv,MIL-USMC-MARCENT,MARCENT component of CENTCOM (Marine component),raw/r2/marcent.md,OK,,2026-12-07
+30,orgs.csv,MIL-COCOM-SOCOM-SOCCENT,SOCCENT under SOCOM,"raw/r2/centcom_comp.md,raw/cocom/socom_comp.md",OK,,2026-12-07
+31,orgs.csv,MIL-COCOM-SOCOM-SOCSOUTH,SOCSOUTH under SOCOM,raw/r2/socom_factbook_full.txt,OK,,2026-12-07
+32,orgs.csv,MIL-USMC-MARFORSOUTH,MARFORSOUTH stays unchecked / UNVERIFIED,raw/r2/marforsouth.md,OK, [record-state check: no page evidence expected],2026-12-07
+33,orgs.csv,MIL-USA-504TH-MILITARY-INTELLIGENCE-BRIGADE-TX,504th MI Bde under III Armored Corps (name/parent/state only),raw/army_iiicorps.md,OK,,2026-12-07
+34,orgs.csv,MIL-USA-44TH-MEDICAL-BRIGADE-NC,44th Medical Bde under XVIII Airborne Corps,raw/army_xviii.md,OK,,2026-12-07
+35,headcounts.csv,MIL-H-001,"Army active duty 457,313",raw/dmdc/strength_summary.txt,OK,pdftotext of strength_summary.pdf,2026-12-07
+36,,,Guard armory roll-up totals 172 across states,raw/mirta_points.json,OK,,2026-12-07
+37,,,Other (non-armory) MIRTA sites by name = 532 rows,raw/mirta_points.json,OK,,2026-12-07
+38,legal_backbone.csv,,10 USC 8013(a)(2) seven-year rule for Secretary of the Navy,raw/usc_text/10_8013.txt,OK,,2026-12-07
+39,legal_backbone.csv,,18 USC 1385 covers the Space Force,raw/usc_text/18_1385.txt,OK,,2026-12-07
+40,legal_backbone.csv,,14 USC 103: Coast Guard is a service in DHS except when operating in the Navy,raw/usc_text/14_103.txt,OK,,2026-12-07
+41,legal_backbone.csv,,"10 USC 251: insurrection in a State, President may call militia into Federal service on request",raw/usc_text/10_251.txt,OK,,2026-12-07
+42,legal_backbone.csv,,32 USC 109(a): State may maintain no troops other than its National Guard and defense forces,raw/usc_text/32_109.txt,OK,,2026-12-07

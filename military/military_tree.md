@@ -1,0 +1,634 @@
+# U.S. military map: tree view (DRAFT)
+
+Generated from `orgs.csv` (502 orgs) and `leaders.csv` (105 seat rows) on 2026-12-07 (America/Los_Angeles; round 2).
+Public, official, unclassified sources only. Names appear only for Senate-confirmed civilians, 3- and 4-star officers,
+COCOM commanders, service chiefs and senior enlisted advisors. Everything else is position-only.
+Each line links its source. **[UNVERIFIED]** marks anything not confirmed on an official page.
+`component of:` shows the COCOM a service command presents forces to (10 U.S.C. 162).
+
+Parent-link grades: yes 458, implied 33, unchecked 9, n/a 2.
+
+Parent calls of December 9, 2026, 9:03 AM PT: AFSPACE is not a separate row. It is an alternate designation of First Air Force (AFNORTH and AFSPACE), a component of NORTHCOM and SPACECOM (af.mil, May 13, 2022). The 25th Infantry Division stays under I Corps, and that parent link is implied. Eighth Army stays under the Army root. A 2023 USARPAC brochure places Eighth Army under USARPAC, and that conflicts with the "less the Korean Peninsula" wording on army.mil/organization.
+
+- **President of the United States (Commander in Chief of the Army and Navy)** `MIL-POTUS` — national command; U.S. Const. art. II, sec. 2, cl. 1 [src](https://www.archives.gov/founding-docs/constitution-transcript)
+  - **Department of War (statutory name: Department of Defense)** `MIL-DOW` — department; 10 U.S.C. 111; EO 14347 (Sept. 5, 2025) secondary title [src](https://www.war.gov/About/)
+    - **Office of the Secretary of War (OSW; statutory: Office of the Secretary of Defense)** `MIL-OSW` — department HQ; 10 U.S.C. 113, 131 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - _Secretary of Defense_ `MIL-S-OSW-SECRETARY-OF-DEFENSE`: Pete Hegseth
+      - _Deputy Secretary of Defense_ `MIL-S-OSW-DEPUTY-SECRETARY-OF-DEFENSE`: Steve Feinberg
+      - **Chief Operating Officer (Deputy Secretary of War)** `MIL-OSW-COO` — OSW principal staff assistant; 10 U.S.C. 132 [src](https://media.defense.gov/2025/Sep/05/2003793285/-1/-1/1/OFFICE-OF-THE-SECRETARY-OF-WAR-ORGANIZATIONAL-STRUCTURE.PDF)
+      - **Under Secretary of War for Research and Engineering (Chief Technology Officer)** `MIL-OSW-USW-RE` — OSW principal staff assistant; 10 U.S.C. 133a [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War for Research and Engineering_ `MIL-S-OSW-USW-RE-UNDER-SECRETARY-OF-WAR-FOR-RESEARCH-AND-ENGI`: people map P08885
+      - **Under Secretary of War for Acquisition and Sustainment (Chief Acquisition & Sustainment Officer / War Acquisition Executive)** `MIL-OSW-USW-AS` — OSW principal staff assistant; 10 U.S.C. 133b [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War for Acquisition and Sustainment_ `MIL-S-OSW-USW-AS-UNDER-SECRETARY-OF-WAR-FOR-ACQUISITION-AND-S`: people map P08774
+      - **Under Secretary of War (Comptroller) / Chief Financial Officer** `MIL-OSW-USW-C` — OSW principal staff assistant; 10 U.S.C. 135 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War (Comptroller)_ `MIL-S-OSW-USW-C-UNDER-SECRETARY-OF-WAR`: people map P08803
+      - **Under Secretary of War for Personnel and Readiness (Chief Human Capital Officer)** `MIL-OSW-USW-PR` — OSW principal staff assistant; 10 U.S.C. 136 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War for Personnel and Readiness_ `MIL-S-OSW-USW-PR-UNDER-SECRETARY-OF-WAR-FOR-PERSONNEL-AND-REA`: people map P08822
+        - **Assistant Secretary of War (Health Affairs)** `MIL-OSW-ASW-HA` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+        - **Assistant Secretary of War (Manpower and Reserve Affairs)** `MIL-OSW-ASW-MRA` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+        - **Assistant Secretary of War (Readiness)** `MIL-OSW-ASW-R` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Under Secretary of War for Intelligence and Security** `MIL-OSW-USW-IS` — OSW principal staff assistant; 10 U.S.C. 137 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War for Intelligence and Security_ `MIL-S-OSW-USW-IS-UNDER-SECRETARY-OF-WAR-FOR-INTELLIGENCE-AND-`: people map P08809
+      - **Under Secretary of War for Policy** `MIL-OSW-USW-P` — OSW principal staff assistant; 10 U.S.C. 134 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Under Secretary of War for Policy_ `MIL-S-OSW-USW-P-UNDER-SECRETARY-OF-WAR-FOR-POLICY`: people map P08847
+        - **Assistant Secretary of War (Special Operations and Low Intensity Conflict)** `MIL-OSW-ASW-SOLIC` — OSW principal staff assistant; 10 U.S.C. 138(b) [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **General Counsel of the Department of War** `MIL-OSW-GC` — OSW principal staff assistant; 10 U.S.C. 140 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _General Counsel_ `MIL-S-OSW-GC-GENERAL-COUNSEL`: people map P08707
+      - **Director, Cost Assessment and Program Evaluation** `MIL-OSW-CAPE` — OSW principal staff assistant; 10 U.S.C. 139a [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Director, CAPE_ `MIL-S-OSW-CAPE-DIRECTOR-CAPE`: people map P08679
+      - **Inspector General of the Department of War** `MIL-OSW-IG` — OSW principal staff assistant; 10 U.S.C. 141; 5 U.S.C. ch. 4 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Inspector General_ `MIL-S-OSW-IG-INSPECTOR-GENERAL`: people map P01172
+      - **Director, Operational Test and Evaluation** `MIL-OSW-DOTE` — OSW principal staff assistant; 10 U.S.C. 139 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Director, Operational Test and Evaluation_ `MIL-S-OSW-DOTE-DIRECTOR-OPERATIONAL-TEST-AND-EVALUATION`: people map P08695
+      - **Chief Information Officer of the Department of War** `MIL-OSW-CIO` — OSW principal staff assistant; 10 U.S.C. 142 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+        - _Chief Information Officer_ `MIL-S-OSW-CIO-CHIEF-INFORMATION-OFFICER`: people map P08644
+      - **Assistant Secretary of War (Legislative Affairs)** `MIL-OSW-ASW-LA` — OSW principal staff assistant; 10 U.S.C. 138 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Assistant to the Secretary of War (Privacy, Civil Liberties, and Transparency)** `MIL-OSW-ATSW-PCLT` — OSW principal staff assistant; no statute cited [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Assistant to the Secretary of War (Public Affairs)** `MIL-OSW-ATSW-PA` — OSW principal staff assistant; no statute cited [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Director, Defense Innovation Unit** `MIL-OSW-DIU` — OSW principal staff assistant; 10 U.S.C. 4127 [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Director, Strategic Capabilities Office** `MIL-OSW-SCO` — OSW principal staff assistant; no statute cited [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Director of Administration and Management** `MIL-OSW-DAM` — OSW principal staff assistant; no statute cited [src](https://www.war.gov/About/Office-of-the-Secretary-of-War/)
+      - **Assistant Secretary of War (Acquisition)** `MIL-OSW-ASW-A` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Critical Technologies)** `MIL-OSW-ASW-CT` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Cyber Policy)** `MIL-OSW-ASW-CP` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Energy, Installations, and Environment)** `MIL-OSW-ASW-EIE` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Homeland Defense and Americas Security Affairs)** `MIL-OSW-ASW-HDASA` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Indo-Pacific Security Affairs)** `MIL-OSW-ASW-IPSA` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Industrial Base Policy)** `MIL-OSW-ASW-IBP` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (International Armaments Cooperation)** `MIL-OSW-ASW-IAC` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (International Security Affairs)** `MIL-OSW-ASW-ISA` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Mission Capabilities)** `MIL-OSW-ASW-MC` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Nuclear Deterrence, Chemical, and Biological Defense Policy and Programs)** `MIL-OSW-ASW-NDCBDPP` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Science and Technology)** `MIL-OSW-ASW-ST` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Space Policy)** `MIL-OSW-ASW-SP` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Strategy, Plans and Forces)** `MIL-OSW-ASW-SPF` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Assistant Secretary of War (Sustainment)** `MIL-OSW-ASW-S` — OSW assistant secretary; 10 U.S.C. 138 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+    - **Joint Chiefs of Staff** `MIL-JCS` — joint advisory body; 10 U.S.C. 151 [src](https://www.jcs.mil/About/The-Joint-Staff/Chairman/)
+      - _Chairman, Joint Chiefs of Staff_ `MIL-S-JCS-CHAIRMAN-JOINT-CHIEFS-OF-STAFF`: Dan Caine
+      - _Vice Chairman, Joint Chiefs of Staff_ `MIL-S-JCS-VICE-CHAIRMAN-JOINT-CHIEFS-OF-STAFF`: Christopher J. Mahoney
+      - _Senior Enlisted Advisor to the Chairman of the Joint Chiefs of Staff_ `MIL-S-JCS-SENIOR-ENLISTED-ADVISOR-TO-THE-CHAIRMAN-OF-T`: David L. Isom
+      - **Chairman of the Joint Chiefs of Staff** `MIL-CJCS` — joint advisory body; 10 U.S.C. 152-153 [src](https://www.war.gov/About/Leadership/)
+        - **Senior Enlisted Advisor to the Chairman** `MIL-SEAC` — senior enlisted; no statute cited [src](https://www.jcs.mil/About/The-Joint-Staff/Senior-Enlisted-Advisor-to-the-Chairman/)
+        - **Joint Staff** `MIL-JS` — joint staff; 10 U.S.C. 155 [src](https://www.jcs.mil/Site-Map/)
+          - _Director, Joint Staff_ `MIL-S-JS-DIRECTOR-JOINT-STAFF`: Paul Spedero Jr.
+          - **Directorate of Management** `MIL-JS-DOM` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/Directorates-of-Management/)
+          - **J1 | Manpower and Personnel** `MIL-JS-J1` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J1-Manpower-and-Personnel/)
+          - **J2 | Joint Staff Intelligence** `MIL-JS-J2` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J2-Joint-Staff-Intelligence/)
+            - _Director for Intelligence, J2_ `MIL-S-JS-J2-DIRECTOR-FOR-INTELLIGENCE-J2`: Thomas M. Henderschedt
+          - **J3 | Operations** `MIL-JS-J3` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J3-Operations/)
+            - _Director for Operations, J3_ `MIL-S-JS-J3-DIRECTOR-FOR-OPERATIONS-J3`: David L. Odom
+          - **J4 | Logistics** `MIL-JS-J4` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J4-Logistics/)
+            - _Director for Logistics, J4_ `MIL-S-JS-J4-DIRECTOR-FOR-LOGISTICS-J4`: Keith D. Reventlow
+          - **J5 | Strategy, Plans and Policy** `MIL-JS-J5` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J5-Strategy-Plans-and-Policy/)
+            - _Director for Strategy, Plans, and Policy, J5_ `MIL-S-JS-J5-DIRECTOR-FOR-STRATEGY-PLANS-AND-POLICY`: VACANT [UNVERIFIED]
+            - **Joint Center for International Security Force Assistance (JCISFA)** `MIL-JS-J5-JCISFA` — joint staff activity; no statute cited [src](https://www.jcs.mil/Directorates/J5-Strategy-Plans-and-Policy/JCISFA/)
+          - **J6 | C4 & Cyber** `MIL-JS-J6` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J6-C4-Cyber/)
+            - _Director for Command, Control, Communications and Computers (C4)/Cyber, Chief Information Officer, J-6_ `MIL-S-JS-J6-DIRECTOR-FOR-COMMAND-CONTROL-COMMUNICATIONS-`: David T. Isaacson
+          - **J7 | Joint Force Development** `MIL-JS-J7` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J7-Joint-Force-Development/)
+            - _Director for Joint Force Development-Integration, J7_ `MIL-S-JS-J7-DIRECTOR-FOR-JOINT-FORCE-DEVELOPMENT-INTEGRA`: Stephen E. Liszewski
+          - **J8 | Force Structure, Resources & Assessment** `MIL-JS-J8` — joint staff directorate; 10 U.S.C. 155 [src](https://www.jcs.mil/Directorates/J8-Force-Structure-Resources-Assessment/)
+            - _Director for Force Structure, Resources & Assessment, J8_ `MIL-S-JS-J8-DIRECTOR-FOR-FORCE-STRUCTURE-RESOURCES-ASSES`: Steven P. Whitney
+      - **Vice Chairman of the Joint Chiefs of Staff** `MIL-VCJCS` — joint advisory body; 10 U.S.C. 154 [src](https://www.war.gov/About/Leadership/)
+    - **National Guard Bureau** `MIL-NGB` — joint activity; 10 U.S.C. 10501-10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - _Chief, National Guard Bureau_ `MIL-S-NGB-CHIEF-NATIONAL-GUARD-BUREAU`: Steven S. Nordhaus
+      - _Vice Chief, National Guard Bureau_ `MIL-S-NGB-VICE-CHIEF-NATIONAL-GUARD-BUREAU`: Thomas M. Carden, Jr.
+      - _Senior Enlisted Advisor to the Chief, National Guard Bureau_ `MIL-S-NGB-SENIOR-ENLISTED-ADVISOR-TO-THE-CHIEF-NATIONA`: John T. Raines III
+      - **Joint Force Headquarters - Alabama National Guard** `MIL-NG-JFHQ-ALABAMA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Alaska National Guard** `MIL-NG-JFHQ-ALASKA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Arizona National Guard** `MIL-NG-JFHQ-ARIZONA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Arkansas National Guard** `MIL-NG-JFHQ-ARKANSAS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - California National Guard** `MIL-NG-JFHQ-CALIFORNIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Colorado National Guard** `MIL-NG-JFHQ-COLORADO` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Connecticut National Guard** `MIL-NG-JFHQ-CONNECTICUT` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Delaware National Guard** `MIL-NG-JFHQ-DELAWARE` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - District of Columbia National Guard** `MIL-NG-JFHQ-DISTRICT-OF-COLUMBIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Florida National Guard** `MIL-NG-JFHQ-FLORIDA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Georgia National Guard** `MIL-NG-JFHQ-GEORGIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Guam National Guard** `MIL-NG-JFHQ-GUAM` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Hawaii National Guard** `MIL-NG-JFHQ-HAWAII` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Idaho National Guard** `MIL-NG-JFHQ-IDAHO` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Illinois National Guard** `MIL-NG-JFHQ-ILLINOIS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Indiana National Guard** `MIL-NG-JFHQ-INDIANA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Iowa National Guard** `MIL-NG-JFHQ-IOWA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Kansas National Guard** `MIL-NG-JFHQ-KANSAS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Kentucky National Guard** `MIL-NG-JFHQ-KENTUCKY` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Louisiana National Guard** `MIL-NG-JFHQ-LOUISIANA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Maine National Guard** `MIL-NG-JFHQ-MAINE` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Maryland National Guard** `MIL-NG-JFHQ-MARYLAND` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Massachusetts National Guard** `MIL-NG-JFHQ-MASSACHUSETTS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Michigan National Guard** `MIL-NG-JFHQ-MICHIGAN` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Minnesota National Guard** `MIL-NG-JFHQ-MINNESOTA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Mississippi National Guard** `MIL-NG-JFHQ-MISSISSIPPI` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Missouri National Guard** `MIL-NG-JFHQ-MISSOURI` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Montana National Guard** `MIL-NG-JFHQ-MONTANA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Nebraska National Guard** `MIL-NG-JFHQ-NEBRASKA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Nevada National Guard** `MIL-NG-JFHQ-NEVADA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - New Hampshire National Guard** `MIL-NG-JFHQ-NEW-HAMPSHIRE` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - New Jersey National Guard** `MIL-NG-JFHQ-NEW-JERSEY` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - New Mexico National Guard** `MIL-NG-JFHQ-NEW-MEXICO` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - New York National Guard** `MIL-NG-JFHQ-NEW-YORK` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - North Carolina National Guard** `MIL-NG-JFHQ-NORTH-CAROLINA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - North Dakota National Guard** `MIL-NG-JFHQ-NORTH-DAKOTA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Ohio National Guard** `MIL-NG-JFHQ-OHIO` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Oklahoma National Guard** `MIL-NG-JFHQ-OKLAHOMA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Oregon National Guard** `MIL-NG-JFHQ-OREGON` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Pennsylvania National Guard** `MIL-NG-JFHQ-PENNSYLVANIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Puerto Rico National Guard** `MIL-NG-JFHQ-PUERTO-RICO` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Rhode Island National Guard** `MIL-NG-JFHQ-RHODE-ISLAND` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - South Carolina National Guard** `MIL-NG-JFHQ-SOUTH-CAROLINA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - South Dakota National Guard** `MIL-NG-JFHQ-SOUTH-DAKOTA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Tennessee National Guard** `MIL-NG-JFHQ-TENNESSEE` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Texas National Guard** `MIL-NG-JFHQ-TEXAS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Utah National Guard** `MIL-NG-JFHQ-UTAH` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Vermont National Guard** `MIL-NG-JFHQ-VERMONT` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Virgin Islands National Guard** `MIL-NG-JFHQ-VIRGIN-ISLANDS` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Virginia National Guard** `MIL-NG-JFHQ-VIRGINIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Washington National Guard** `MIL-NG-JFHQ-WASHINGTON` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - West Virginia National Guard** `MIL-NG-JFHQ-WEST-VIRGINIA` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Wisconsin National Guard** `MIL-NG-JFHQ-WISCONSIN` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Joint Force Headquarters - Wyoming National Guard** `MIL-NG-JFHQ-WYOMING` — state joint force headquarters; 32 U.S.C. 104, 314 (adjutant general); 10 U.S.C. 10503 [src](https://www.nationalguard.mil/Resources/State-Websites/)
+      - **Air National Guard (NGB directorate)** `MIL-NGB-AIR-NATIONAL-GUARD` — NGB directorate; 10 U.S.C. 10506 [src](https://www.nationalguard.mil/Leadership/DANG/)
+      - **Army National Guard (NGB directorate)** `MIL-NGB-ARMY-NATIONAL-GUARD` — NGB directorate; 10 U.S.C. 10506 [src](https://www.nationalguard.mil/Leadership/DARNG/)
+    - **Department of the Army** `MIL-DA` — military department; 10 U.S.C. 7011 [src](https://www.army.mil/organization/)
+      - _Secretary of the Army_ `MIL-S-DA-SECRETARY-OF-THE-ARMY`: Adam R. Telle (acting)
+      - _Under Secretary of the Army_ `MIL-S-DA-UNDER-SECRETARY-OF-THE-ARMY`: Michael Obadal
+      - _Chief of Staff of the Army_ `MIL-S-DA-CHIEF-OF-STAFF-OF-THE-ARMY`: VACANT
+      - _Vice Chief of Staff of the Army_ `MIL-S-DA-VICE-CHIEF-OF-STAFF-OF-THE-ARMY`: Christopher C. LaNeve
+      - _SERGEANT MAJOR OF THE ARMY_ `MIL-S-DA-SERGEANT-MAJOR-OF-THE-ARMY`: Michael R. Weimer
+      - _Chief of Staff of the Army (performing the duties)_ `MIL-S-DA-CHIEF-OF-STAFF-OF-THE-ARMY-PTDO`: Christopher C. LaNeve (ptdo)
+      - **U.S. Army** `MIL-USA` — service; 10 U.S.C. 7062 [src](https://www.army.mil/organization/)
+        - **U.S. Army Materiel Command (AMC)** `MIL-USA-AMC` — Army command (ACOM); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Redstone Arsenal, Alabama) [src](https://www.army.mil/organization/)
+        - **U.S. Army Transformation and Training Command (T2COM)** `MIL-USA-T2COM` — Army command (ACOM); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Austin, Texas) [src](https://www.army.mil/organization/)
+        - **U.S. Army Cyber Command (ARCYBER)** `MIL-USA-ARCYBER` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Gordon, Georgia; component of: MIL-COCOM-CYBERCOM) [src](https://www.army.mil/organization/)
+        - **U.S. Army Transportation Command (ARTRANS)** `MIL-USA-ARTRANS` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Scott Air Force Base, Illinois; component of: MIL-COCOM-TRANSCOM) [src](https://www.army.mil/organization/)
+        - **U.S. Army Central (USARCENT)** `MIL-USA-USARCENT` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Shaw Air Force Base, South Carolina; component of: MIL-COCOM-CENTCOM) [src](https://www.army.mil/organization/)
+        - **U.S. Army Europe and Africa (USAREUR-AF)** `MIL-USA-USAREUR-AF` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Wiesbaden, Germany; component of: MIL-COCOM-EUCOM; MIL-COCOM-AFRICOM) [src](https://www.army.mil/organization/)
+          - **III Armored Corps** `MIL-USA-III-CORPS` — corps; 10 U.S.C. 7013 (HQ: Fort Cavazos) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **1st Armored Division** `MIL-USA-1ST-ARMORED-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Bliss) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **1st Cavalry Division** `MIL-USA-1ST-CAVALRY-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Cavazos) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **1st Infantry Division** `MIL-USA-1ST-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Riley) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **13th Armored Corps Sustainment Command** `MIL-USA-13TH-ARMORED-CORPS-SUSTAINMENT-COMMAND-TX` — sustainment command; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **36th Engineer Brigade** `MIL-USA-36TH-ENGINEER-BRIGADE-TX` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **504th Military Intelligence Brigade** `MIL-USA-504TH-MILITARY-INTELLIGENCE-BRIGADE-TX` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **3d Cavalry Regiment** `MIL-USA-3D-CAVALRY-REGIMENT-TX` — regiment; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **89th Military Police Brigade** `MIL-USA-89TH-MILITARY-POLICE-BRIGADE-TX` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **11th Corps Signal Brigade** `MIL-USA-11TH-CORPS-SIGNAL-BRIGADE-TX` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **1st Medical Brigade** `MIL-USA-1ST-MEDICAL-BRIGADE-TX` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Texas) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+            - **75th Field Artillery Brigade** `MIL-USA-75TH-FIELD-ARTILLERY-BRIGADE-OK` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: Oklahoma) [src](https://home.army.mil/hood/units-tenants/iii-corps)
+          - **V Corps** `MIL-USA-V-CORPS` — corps; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Fort Knox) [src](https://www.vcorps.army.mil/About-Us/Contact-Us/)
+          - **U.S. Army Southern European Task Force, Africa (SETAF-AF)** `MIL-USA-SETAF-AF` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-AFRICOM) [src](https://www.africom.mil/about-the-command/our-team)
+        - **U.S. Army Pacific (USARPAC)** `MIL-USA-USARPAC` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Shafter, Hawaii; component of: MIL-COCOM-PACOM) [src](https://www.army.mil/organization/)
+          - **I Corps** `MIL-USA-I-CORPS` — corps; 10 U.S.C. 7013 (HQ: Joint Base Lewis-McChord) [src](https://www.army.mil/icorps)
+            - **4th Infantry Division** `MIL-USA-4TH-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Carson) [src](https://www.army.mil/icorps)
+            - **7th Infantry Division** `MIL-USA-7TH-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Joint Base Lewis-McChord) [src](https://www.army.mil/icorps)
+            - **25th Infantry Division** `MIL-USA-25TH-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Schofield Barracks) [src](https://www.usarpac.army.mil/Our-Story/Our-News/Article-Display/Article/4487448/i-corps-leading-transformation-efforts-in-the-pacific/)
+          - **11th Airborne Division** `MIL-USA-11TH-AIRBORNE-DIVISION` — division; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Joint Base Elmendorf-Richardson) [src](https://www.army.mil/11thairborne)
+        - **U.S. Army Space and Missile Defense Command (USASMDC)** `MIL-USA-USASMDC` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Huntsville, Alabama; component of: MIL-COCOM-SPACECOM; MIL-COCOM-STRATCOM) [src](https://www.army.mil/organization/)
+        - **U.S. Army Special Operations Command (USASOC)** `MIL-USA-USASOC` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Bragg, North Carolina; component of: MIL-COCOM-SOCOM) [src](https://www.army.mil/organization/)
+        - **U.S. Army Western Hemisphere Command (USAWHC)** `MIL-USA-USAWHC` — Army service component command (ASCC); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Bragg, North Carolina; component of: MIL-COCOM-NORTHCOM; MIL-COCOM-SOUTHCOM) [src](https://www.army.mil/organization/)
+          - **First Army** `MIL-USA-FIRST-ARMY` — numbered army; 10 U.S.C. 7013 (HQ: Rock Island Arsenal) [src](https://www.first.army.mil/)
+          - **Fifth Army (U.S. Army North)** `MIL-USA-FIFTH-ARMY` — numbered army; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Fort Sam Houston) [src](https://www.army.mil/article/204070/army_secretary_mark_t_esper_visits_fort_sam_houston)
+          - **XVIII Airborne Corps** `MIL-USA-XVIII-ABN-CORPS` — corps; 10 U.S.C. 7013 (HQ: Fort Bragg) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **3rd Infantry Division** `MIL-USA-3RD-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Stewart) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **10th Mountain Division** `MIL-USA-10TH-MOUNTAIN-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Drum) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **82nd Airborne Division** `MIL-USA-82ND-AIRBORNE-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Bragg) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **101st Airborne Division (Air Assault)** `MIL-USA-101ST-AIRBORNE-DIVISION` — division; 10 U.S.C. 7013 (HQ: Fort Campbell) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **3rd Corps Sustainment Command** `MIL-USA-3RD-CORPS-SUSTAINMENT-COMMAND-NC` — sustainment command; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **16th Military Police Brigade** `MIL-USA-16TH-MILITARY-POLICE-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **18th Field Artillery Brigade** `MIL-USA-18TH-FIELD-ARTILLERY-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **20th Engineer Brigade** `MIL-USA-20TH-ENGINEER-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **35th Signal Brigade** `MIL-USA-35TH-SIGNAL-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **44th Medical Brigade** `MIL-USA-44TH-MEDICAL-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+            - **525th Military Intelligence Brigade** `MIL-USA-525TH-MILITARY-INTELLIGENCE-BRIGADE-NC` — brigade; 10 U.S.C. 7013 (Secretary of the Army organizing authority) (HQ: North Carolina) [src](https://home.army.mil/bragg/units-tenants/xviii-airborne-co)
+        - **Arlington National Cemetery (ANC)** `MIL-USA-ANC` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Arlington, Virginia) [src](https://www.army.mil/organization/)
+        - **U.S. Army Test and Evaluation Command (ATEC)** `MIL-USA-ATEC` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Aberdeen Proving Ground, Maryland) [src](https://www.army.mil/organization/)
+        - **Civilian Human Resources Agency (CHRA)** `MIL-USA-CHRA` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Aberdeen Proving Ground, Maryland) [src](https://www.army.mil/organization/)
+        - **U.S. Army Human Resources Command (HRC)** `MIL-USA-HRC` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Knox, Kentucky) [src](https://www.army.mil/organization/)
+        - **U.S. Army Intelligence and Security Command (INSCOM)** `MIL-USA-INSCOM` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Belvoir, Virginia) [src](https://www.army.mil/organization/)
+        - **U.S. Army Military District of Washington (MDW)** `MIL-USA-MDW` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort McNair, Washington, D.C.) [src](https://www.army.mil/organization/)
+        - **U.S. Army Medical Command (MEDCOM)** `MIL-USA-MEDCOM` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Sam Houston, Texas) [src](https://www.army.mil/organization/)
+        - **Military Postal Service Agency (MPSA)** `MIL-USA-MPSA` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Arlington, Virginia) [src](https://www.army.mil/organization/)
+        - **U.S. Army Acquisition Support Center (USAASC)** `MIL-USA-USAASC` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Fort Belvoir, Virginia) [src](https://www.army.mil/organization/)
+        - **U.S. Army Corps of Engineers (USACE)** `MIL-USA-USACE` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Washington, D.C.) [src](https://www.army.mil/organization/)
+        - **U.S. Army Criminal Investigation Division (USACID)** `MIL-USA-USACID` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Quantico, Virginia) [src](https://www.army.mil/organization/)
+        - **U.S. Army War College (USAWC)** `MIL-USA-USAWC` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: Carlisle, Pennsylvania) [src](https://www.army.mil/organization/)
+        - **U.S. Military Academy (USMA)** `MIL-USA-USMA` — direct reporting unit (DRU); 10 U.S.C. 7013 (Secretary's organizing authority) (HQ: West Point, New York) [src](https://www.army.mil/organization/)
+        - **Eighth Army** `MIL-USA-EIGHTH-ARMY` — numbered army; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Camp Humphreys, Republic of Korea) [src](https://www.army.mil/8tharmy)
+          - **2nd Infantry Division** `MIL-USA-2ND-INFANTRY-DIVISION` — division; 10 U.S.C. 7013 **[UNVERIFIED]** (HQ: Joint Base Lewis-McChord) [src](https://home.army.mil/lewis-mcchord/)
+        - **U.S. Army Reserve Command (USARC)** `MIL-USAR-USARC` — reserve command; 10 U.S.C. 10171 [src](https://www.usar.army.mil/USARC/)
+          - **1st Mission Support Command** `MIL-USAR-1ST-MISSION-SUPPORT-COMMAND` — reserve major command; 10 U.S.C. 10171 **[UNVERIFIED]** [src](https://www.usar.army.mil/1stMSC/)
+          - **7th Mission Support Command** `MIL-USAR-7TH-MISSION-SUPPORT-COMMAND` — reserve major command; 10 U.S.C. 10171 **[UNVERIFIED]** [src](https://www.usar.army.mil/7thMSC/)
+          - **9th Mission Support Command** `MIL-USAR-9TH-MISSION-SUPPORT-COMMAND` — reserve major command; 10 U.S.C. 10171 **[UNVERIFIED]** [src](https://www.usar.army.mil/9thMSC/)
+          - **63rd Readiness Division** `MIL-USAR-63RD-READINESS-DIVISION` — reserve readiness division; 10 U.S.C. 10171 [src](https://www.usar.army.mil/63rdRD/)
+          - **81st Readiness Division** `MIL-USAR-81ST-READINESS-DIVISION` — reserve readiness division; 10 U.S.C. 10171 [src](https://www.usar.army.mil/81stRD/)
+          - **88th Readiness Division** `MIL-USAR-88TH-READINESS-DIVISION` — reserve readiness division; 10 U.S.C. 10171 [src](https://www.usar.army.mil/88thRD/)
+          - **99th Readiness Division** `MIL-USAR-99TH-READINESS-DIVISION` — reserve readiness division; 10 U.S.C. 10171 [src](https://www.usar.army.mil/99thRD/)
+        - **Army National Guard of the United States (reserve component)** `MIL-RC-ARNGUS` — reserve component; 10 U.S.C. 10101, 10105 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Army Reserve (reserve component)** `MIL-RC-USAR` — reserve component; 10 U.S.C. 10101, 10104 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Army brigade / brigade combat team (generic echelon; units not itemized this round)** `MIL-GEN-ARMY-BDE` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+          - **Army battalion (generic echelon)** `MIL-GEN-ARMY-BN` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+    - **Department of the Navy** `MIL-DN` — military department; 10 U.S.C. 8011 [src](https://www.navy.mil/About)
+      - _Secretary of the Navy_ `MIL-S-DN-SECRETARY-OF-THE-NAVY`: Hung Cao (acting)
+      - _Under Secretary of the Navy_ `MIL-S-DN-UNDER-SECRETARY-OF-THE-NAVY`: Hung Cao (incumbent (acting as Secretary))
+      - _Chief of Naval Operations_ `MIL-S-DN-CHIEF-OF-NAVAL-OPERATIONS`: Daryl Caudle
+      - _Vice Chief of Naval Operations_ `MIL-S-DN-VICE-CHIEF-OF-NAVAL-OPERATIONS`: James W. Kilby
+      - _Master Chief Petty Officer of the Navy_ `MIL-S-DN-MASTER-CHIEF-PETTY-OFFICER-OF-THE-NAVY`: John Perryman
+      - _Under Secretary of the Navy (performing the duties of)_ `MIL-S-DN-UNDER-SECRETARY-OF-THE-NAVY-PTDO`: William Toti (ptdo) [UNVERIFIED]
+      - **U.S. Navy** `MIL-USN` — service; 10 U.S.C. 8062 [src](https://www.navy.mil/About)
+        - **U.S. Fleet Cyber Command (FCC)** `MIL-USN-U-S-FLEET-CYBER-COMMAND` — Echelon II; 10 U.S.C. 8013, 8062 (HQ: Fort George Meade, Maryland (Maritime Operations Center); component of: MIL-COCOM-CYBERCOM) [src](https://www.fcc.navy.mil/)
+          - **U.S. Tenth Fleet** `MIL-USN-U-S-TENTH-FLEET` — Numbered fleet / operational arm; 10 U.S.C. 8013, 8062 (HQ: Fort George Meade, Maryland (Maritime Operations Center)) [src](https://www.fcc.navy.mil/)
+        - **Naval Information Warfare Systems Command (NAVWAR)** `MIL-USN-NAVAL-INFORMATION-WARFARE-SYSTEMS-COMMAND` — Systems command; 10 U.S.C. 8013, 8062 (HQ: San Diego, California) [src](https://www.navwar.navy.mil/Contact/)
+        - **Naval Facilities Engineering Systems Command (NAVFAC)** `MIL-USN-NAVAL-FACILITIES-ENGINEERING-SYSTEMS-COMMAND` — Systems command; 10 U.S.C. 8013, 8062 (HQ: Washington Navy Yard, District of Columbia) [src](https://www.navfac.navy.mil/)
+        - **Naval Supply Systems Command (NAVSUP)** `MIL-USN-NAVAL-SUPPLY-SYSTEMS-COMMAND` — Systems command; 10 U.S.C. 8013, 8062 (HQ: Naval Support Activity Mechanicsburg, Pennsylvania) [src](https://www.navsup.navy.mil/)
+        - **Naval Air Systems Command (NAVAIR)** `MIL-USN-NAVAL-AIR-SYSTEMS-COMMAND` — Systems command; 10 U.S.C. 8013, 8062 (HQ: Patuxent River, Maryland (official page says headquarters is in Patuxent River; installation not named)) [src](https://www.navair.navy.mil/about)
+        - **Naval Sea Systems Command (NAVSEA)** `MIL-USN-NAVAL-SEA-SYSTEMS-COMMAND` — Systems command; 10 U.S.C. 8013, 8062 (HQ: Washington Navy Yard, District of Columbia) [src](https://www.navsea.navy.mil/Contact/)
+        - **U.S. Fleet Forces Command** `MIL-USN-U-S-FLEET-FORCES-COMMAND` — fleet command; 10 U.S.C. 8013, 8062 (HQ: Naval Station Norfolk, Virginia; component of: MIL-COCOM-NORTHCOM) [src](https://www.usff.navy.mil/)
+          - **U.S. Second Fleet** `MIL-USN-U-S-SECOND-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Naval Station Norfolk, Virginia) [src](https://www.c2f.usff.navy.mil/)
+          - **Naval Surface Force Atlantic (SURFLANT)** `MIL-USN-NAVAL-SURFACE-FORCE-ATLANTIC` — type command; 10 U.S.C. 8013, 8062 (HQ: Naval Station Norfolk, Virginia) [src](https://www.surflant.usff.navy.mil/)
+          - **Naval Air Force Atlantic (COMNAVAIRLANT)** `MIL-USN-NAVAL-AIR-FORCE-ATLANTIC` — type command; 10 U.S.C. 8013, 8062 (HQ: Naval Station Norfolk, Virginia) [src](https://www.airlant.usff.navy.mil/)
+          - **Naval Submarine Forces (COMSUBFOR)** `MIL-USN-NAVAL-SUBMARINE-FORCES` — type command; 10 U.S.C. 8013, 8062 (HQ: Naval Support Activity Hampton Roads, Virginia) [src](https://www.sublant.usff.navy.mil/)
+          - **Navy Expeditionary Combat Command (NECC)** `MIL-USN-NAVY-EXPEDITIONARY-COMBAT-COMMAND` — type command; 10 U.S.C. 8013, 8062 (HQ: Joint Expeditionary Base Little Creek-Fort Story, Virginia) [src](https://www.necc.usff.navy.mil/)
+          - **Naval Information Forces (NAVIFOR)** `MIL-USN-NAVAL-INFORMATION-FORCES` — type command; 10 U.S.C. 8013, 8062 (HQ: Suffolk, Virginia) [src](https://www.navifor.usff.navy.mil/)
+          - **Military Sealift Command (MSC)** `MIL-USN-MSC` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-TRANSCOM) [src](https://www.ustranscom.mil/pages/a81vedvfaa925mq53vzaj1ur)
+        - **U.S. Pacific Fleet** `MIL-USN-U-S-PACIFIC-FLEET` — fleet command; 10 U.S.C. 8013, 8062 (HQ: Joint Base Pearl Harbor-Hickam, Hawaii; component of: MIL-COCOM-PACOM) [src](https://www.cpf.navy.mil/about-us/)
+          - **U.S. Third Fleet** `MIL-USN-U-S-THIRD-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Naval Base Point Loma, California) [src](https://www.c3f.navy.mil/About-Us/History/)
+          - **U.S. Seventh Fleet** `MIL-USN-U-S-SEVENTH-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Fleet Activities Yokosuka, Japan) [src](https://www.c7f.navy.mil/command-support/welcome-aboard/)
+          - **Naval Surface Forces, U.S. Pacific Fleet (SURFPAC/CNSP)** `MIL-USN-NAVAL-SURFACE-FORCES-U-S-PACIFIC-FLEET` — type command; 10 U.S.C. 8013, 8062 (HQ: Naval Base San Diego, California) [src](https://www.surfpac.navy.mil/)
+          - **Naval Air Forces (COMNAVAIRFOR)** `MIL-USN-NAVAL-AIR-FORCES` — type command; 10 U.S.C. 8013, 8062 (HQ: Naval Air Station North Island, California) [src](https://www.airpac.navy.mil/)
+          - **Naval Submarine Forces Pacific (COMSUBPAC)** `MIL-USN-NAVAL-SUBMARINE-FORCES-PACIFIC` — type command; 10 U.S.C. 8013, 8062 (HQ: Joint Base Pearl Harbor-Hickam, Hawaii) [src](https://www.csp.navy.mil/)
+        - **U.S. Naval Forces Europe-Africa (NAVEUR-NAVAF)** `MIL-USN-U-S-NAVAL-FORCES-EUROPE-AFRICA` — fleet command; 10 U.S.C. 8013, 8062 (HQ: Naval Support Activity Naples, Italy; component of: MIL-COCOM-EUCOM; MIL-COCOM-AFRICOM) [src](https://www.c6f.navy.mil/)
+          - **U.S. Sixth Fleet** `MIL-USN-U-S-SIXTH-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Capodichino Navy Base, Naples, Italy) [src](https://www.c6f.navy.mil/Command-Support/Welcome-Aboard/US-6th-Fleet/)
+        - **U.S. Naval Forces Central Command (NAVCENT)** `MIL-USN-NAVCENT` — fleet command; 10 U.S.C. 8013 (component of: MIL-COCOM-CENTCOM) [src](https://www.cusnc.navy.mil/Subs-and-Squadrons/)
+          - **U.S. Fifth Fleet** `MIL-USN-U-S-FIFTH-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Naval Support Activity Bahrain) [src](https://www.cusnc.navy.mil/Subs-and-Squadrons/)
+        - **Navy Reserve Force (Commander, Navy Reserve Force)** `MIL-USNR-NAVRESFOR` — reserve command; 10 U.S.C. 10172 (HQ: Norfolk, Virginia) [src](https://www.navyreserve.navy.mil/Contact-Us/)
+        - **Navy Reserve (reserve component)** `MIL-RC-USNR` — reserve component; 10 U.S.C. 10101, 10108 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Carrier strike group / expeditionary strike group (generic echelon; assignments not mapped on OPSEC line)** `MIL-GEN-NAVY-CSG` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+        - **Naval Special Warfare Command (NSW)** `MIL-USN-NSW` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-SOCOM) [src](https://www.socom.mil/)
+        - **Navy Space Command** `MIL-USN-NAVSPACE` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-SPACECOM) [src](https://www.spacecom.mil/About/Warfighting-Units/)
+        - **U.S. Naval Forces Southern Command (NAVSOUTH)** `MIL-USN-NAVSOUTH` — fleet command; 10 U.S.C. 8013 (HQ: Naval Station Mayport, Florida; component of: MIL-COCOM-SOUTHCOM) [src](https://www.c4f.navy.mil/About-Us/History/)
+          - **U.S. Fourth Fleet** `MIL-USN-U-S-FOURTH-FLEET` — numbered fleet; 10 U.S.C. 8013, 8062 (HQ: Naval Station Mayport, Florida) [src](https://www.fourthfleet.navy.mil/About-Us/History/)
+      - **U.S. Marine Corps** `MIL-USMC` — service; 10 U.S.C. 8063 [src](https://www.marines.mil/Units/)
+        - _Commandant of the Marine Corps_ `MIL-S-USMC-COMMANDANT-OF-THE-MARINE-CORPS`: Eric M. Smith
+        - _Assistant Commandant of the Marine Corps_ `MIL-S-USMC-ASSISTANT-COMMANDANT-OF-THE-MARINE-CORPS`: Bradford J. Gering
+        - _Sergeant Major of the Marine Corps_ `MIL-S-USMC-SERGEANT-MAJOR-OF-THE-MARINE-CORPS`: Carlos A. Ruiz
+        - **U.S. Marine Corps Forces, Pacific (MARFORPAC)** `MIL-USMC-U-S-MARINE-CORPS-FORCES-PACIFIC` — Marine Forces command; 10 U.S.C. 8063 (HQ: Camp H.M. Smith, Hawaii; component of: MIL-COCOM-PACOM) [src](https://www.marforpac.marines.mil/)
+          - **I Marine Expeditionary Force (I MEF)** `MIL-USMC-I-MARINE-EXPEDITIONARY-FORCE` — Marine Expeditionary Force; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Pendleton, California) [src](https://www.imef.marines.mil/Contact-Us/)
+            - **1st Marine Division** `MIL-USMC-1ST-MARINE-DIVISION` — Marine division; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Pendleton, California) [src](https://www.1stmardiv.marines.mil/)
+            - **3rd Marine Aircraft Wing (3rd MAW)** `MIL-USMC-3RD-MARINE-AIRCRAFT-WING` — Marine Aircraft Wing; 10 U.S.C. 8063 (HQ: Marine Corps Air Station Miramar, California) [src](https://www.3rdmaw.marines.mil/)
+            - **1st Marine Logistics Group (1st MLG)** `MIL-USMC-1ST-MARINE-LOGISTICS-GROUP` — Marine Logistics Group; 10 U.S.C. 8063 (HQ: Marine Corps Base Camp Pendleton, California) [src](https://www.1stmlg.marines.mil/)
+          - **III Marine Expeditionary Force (III MEF)** `MIL-USMC-III-MARINE-EXPEDITIONARY-FORCE` — Marine Expeditionary Force; 10 U.S.C. 8063 (HQ: Marine Corps Base Camp Courtney, Okinawa, Japan) [src](https://www.iiimef.marines.mil/)
+            - **3rd Marine Division** `MIL-USMC-3RD-MARINE-DIVISION` — Marine division; 10 U.S.C. 8063 (HQ: Marine Corps Base Camp Courtney, Okinawa, Japan) [src](https://www.3rdmardiv.marines.mil/)
+            - **1st Marine Aircraft Wing (1st MAW)** `MIL-USMC-1ST-MARINE-AIRCRAFT-WING` — Marine Aircraft Wing; 10 U.S.C. 8063 (HQ: Marine Corps Air Station Futenma, Okinawa, Japan) [src](https://www.1stmaw.marines.mil/About/)
+            - **3rd Marine Logistics Group (3rd MLG)** `MIL-USMC-3RD-MARINE-LOGISTICS-GROUP` — Marine Logistics Group; 10 U.S.C. 8063 (HQ: Marine Corps Base Camp Kinser, Okinawa, Japan) [src](https://www.3rdmlg.marines.mil/)
+        - **Marine Forces Command (MARFORCOM/FMFLANT)** `MIL-USMC-MARINE-FORCES-COMMAND` — Marine Forces command; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Lejeune, North Carolina; component of: MIL-COCOM-NORTHCOM) [src](https://www.marforcom.marines.mil/)
+          - **II Marine Expeditionary Force (II MEF)** `MIL-USMC-II-MARINE-EXPEDITIONARY-FORCE` — Marine Expeditionary Force; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Lejeune, North Carolina) [src](https://www.iimef.marines.mil/About/)
+            - **2nd Marine Division** `MIL-USMC-2ND-MARINE-DIVISION` — Marine division; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Lejeune, North Carolina) [src](https://www.2ndmardiv.marines.mil/)
+            - **2nd Marine Aircraft Wing (2nd MAW)** `MIL-USMC-2ND-MARINE-AIRCRAFT-WING` — Marine Aircraft Wing; 10 U.S.C. 8063 (HQ: Marine Corps Air Station Cherry Point, North Carolina) [src](https://www.2ndmaw.marines.mil/)
+            - **2nd Marine Logistics Group (2nd MLG)** `MIL-USMC-2ND-MARINE-LOGISTICS-GROUP` — Marine Logistics Group; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Base Camp Lejeune, North Carolina) [src](https://www.2ndmlg.marines.mil/)
+        - **Marine Forces Reserve (MARFORRES)** `MIL-USMC-MARINE-FORCES-RESERVE` — Marine Forces command; 10 U.S.C. 10173 (HQ: Marine Corps Support Facility New Orleans, Louisiana) [src](https://www.marforres.marines.mil/)
+          - **4th Marine Division** `MIL-USMC-4TH-MARINE-DIVISION` — Marine division; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Support Facility New Orleans, Louisiana) [src](https://www.marforres.marines.mil/Units/4th-Marine-Division/)
+          - **4th Marine Aircraft Wing (4th MAW)** `MIL-USMC-4TH-MARINE-AIRCRAFT-WING` — Marine Aircraft Wing; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Support Facility New Orleans, Louisiana) [src](https://www.marforres.marines.mil/Units/4th-Marine-Aircraft-Wing/)
+          - **4th Marine Logistics Group (4th MLG)** `MIL-USMC-4TH-MARINE-LOGISTICS-GROUP` — Marine Logistics Group; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: Marine Corps Support Facility New Orleans, Louisiana) [src](https://www.marforres.marines.mil/Units/4th-Marine-Logistics-Group/)
+        - **Marine Corps Reserve (reserve component)** `MIL-RC-USMCR` — reserve component; 10 U.S.C. 10101, 10109 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Marine regiment / group -> battalion / squadron (generic echelon)** `MIL-GEN-USMC-REG` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+        - **U.S. Marine Corps Forces Europe and Africa (MARFOREUR/AF)** `MIL-USMC-MARFOREURAF` — COCOM service component; 10 U.S.C. 162 (HQ: Stuttgart, Germany; component of: MIL-COCOM-AFRICOM; MIL-COCOM-EUCOM) [src](https://www.eucom.mil/about-the-command/our-forces)
+        - **Marine Corps Forces Cyberspace Command (MARFORCYBER)** `MIL-USMC-MARFORCYBER` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-CYBERCOM) [src](https://www.cybercom.mil/Components/)
+        - **Marine Forces Special Operations Command (MARSOC)** `MIL-USMC-MARSOC` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-SOCOM) [src](https://www.socom.mil/)
+        - **Marine Corps Forces Space Command (MARFORSPACE)** `MIL-USMC-MARFORSPACE` — COCOM service component; 10 U.S.C. 162 **[UNVERIFIED]** (component of: MIL-COCOM-SPACECOM) [src](https://www.spacecom.mil/About/Warfighting-Units/)
+        - **U.S. Marine Corps Forces, Central Command (MARCENT)** `MIL-USMC-MARCENT` — Marine Forces command; 10 U.S.C. 162; 10 U.S.C. 8063 (HQ: MacDill Air Force Base, Florida; component of: MIL-COCOM-CENTCOM) [src](https://www.marcent.marines.mil/)
+        - **U.S. Marine Corps Forces, Southern Command (MARFORSOUTH)** `MIL-USMC-MARFORSOUTH` — Marine Forces command; 10 U.S.C. 162; 10 U.S.C. 8063 **[UNVERIFIED]** (HQ: New Orleans, Louisiana; component of: MIL-COCOM-SOUTHCOM) [src](https://www.pandr.marines.mil/Portals/136/Docs/Financial%20Reports/2023_USMC%20AFR_FINAL_022324.pdf)
+    - **Department of the Air Force** `MIL-DAF` — military department; 10 U.S.C. 9011 [src](https://www.spaceforce.mil/About-Us/Leadership/)
+      - _Secretary of the Air Force_ `MIL-S-DAF-SECRETARY-OF-THE-AIR-FORCE`: Dr. Troy E. Meink
+      - _Under Secretary of the Air Force_ `MIL-S-DAF-UNDER-SECRETARY-OF-THE-AIR-FORCE`: Matthew L. Lohmeier
+      - _Chief of Staff of the Air Force_ `MIL-S-DAF-CHIEF-OF-STAFF-OF-THE-AIR-FORCE`: Kenneth S. Wilsbach
+      - _Vice Chief of Staff of the Air Force_ `MIL-S-DAF-VICE-CHIEF-OF-STAFF-OF-THE-AIR-FORCE`: John D. Lamontagne
+      - _Chief Master Sgt. of the Air Force_ `MIL-S-DAF-CHIEF-MASTER-SGT-OF-THE-AIR-FORCE`: David R. Wolfe
+      - **U.S. Air Force** `MIL-USAF` — service; 10 U.S.C. 9062 [src](https://www.af.mil/About-Us/Fact-Sheets/)
+        - **Air Combat Command** `MIL-USAF-AIR-COMBAT-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Joint Base Langley-Eustis) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/article/104461/air-combat-command/)
+          - **First Air Force (AFNORTH and AFSPACE)** `MIL-USAF-FIRST-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Tyndall Air Force Base; component of: MIL-COCOM-NORTHCOM; MIL-COCOM-SPACECOM) [src](https://www.acc.af.mil/Units/)
+          - **Ninth Air Force (Air Forces Central)** `MIL-USAF-NINTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Shaw Air Force Base; component of: MIL-COCOM-CENTCOM (agent-read)) [src](https://www.acc.af.mil/Units/)
+          - **Twelfth Air Force (Air Forces Southern)** `MIL-USAF-TWELFTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Davis-Monthan Air Force Base) [src](https://www.acc.af.mil/Units/)
+          - **Fifteenth Air Force** `MIL-USAF-FIFTEENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Shaw Air Force Base) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/1191946/15th-air-force/)
+          - **Sixteenth Air Force (Air Forces Cyber)** `MIL-USAF-SIXTEENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Joint Base San Antonio-Lackland; component of: MIL-COCOM-CYBERCOM) [src](https://www.acc.af.mil/Units/)
+          - **53rd Wing** `MIL-USAF-WING-53RD-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.acc.af.mil/Units/)
+          - **57th Wing** `MIL-USAF-WING-57TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nevada) [src](https://www.acc.af.mil/Units/)
+          - **99th Air Base Wing** `MIL-USAF-WING-99TH-AIR-BASE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nevada) [src](https://www.acc.af.mil/Units/)
+          - **350th Spectrum Warfare Wing** `MIL-USAF-WING-350TH-SPECTRUM-WARFARE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.acc.af.mil/Units/)
+          - **505th Command and Control Wing** `MIL-USAF-WING-505TH-COMMAND-AND-CONTROL-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.acc.af.mil/Units/)
+          - **1st Fighter Wing** `MIL-USAF-WING-1ST-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Virginia) [src](https://www.acc.af.mil/Units/)
+          - **4th Fighter Wing** `MIL-USAF-WING-4TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: North Carolina) [src](https://www.acc.af.mil/Units/)
+          - **20th Fighter Wing** `MIL-USAF-WING-20TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Carolina) [src](https://www.acc.af.mil/Units/)
+          - **23d Wing** `MIL-USAF-WING-23D-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Georgia) [src](https://www.acc.af.mil/Units/)
+          - **25th Attack Wing** `MIL-USAF-WING-25TH-ATTACK-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Carolina) [src](https://www.acc.af.mil/Units/)
+          - **33rd Fighter Wing** `MIL-USAF-WING-33RD-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.acc.af.mil/Units/)
+          - **49th Wing** `MIL-USAF-WING-49TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Mexico) [src](https://www.acc.af.mil/Units/)
+          - **56th Fighter Wing** `MIL-USAF-WING-56TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Arizona) [src](https://www.acc.af.mil/Units/)
+          - **93d Air Ground Operations Wing** `MIL-USAF-WING-93D-AIR-GROUND-OPERATIONS-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Georgia) [src](https://www.acc.af.mil/Units/)
+          - **325th Fighter Wing** `MIL-USAF-WING-325TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.acc.af.mil/Units/)
+          - **355th Wing** `MIL-USAF-WING-355TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Arizona) [src](https://www.acc.af.mil/Units/)
+          - **366th Fighter Wing** `MIL-USAF-WING-366TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Idaho) [src](https://www.acc.af.mil/Units/)
+          - **388th Fighter Wing** `MIL-USAF-WING-388TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Utah) [src](https://www.acc.af.mil/Units/)
+          - **432d Wing** `MIL-USAF-WING-432D-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nevada) [src](https://www.acc.af.mil/Units/)
+          - **461st Wing** `MIL-USAF-WING-461ST-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Georgia) [src](https://www.acc.af.mil/Units/)
+          - **552d Air Control Wing** `MIL-USAF-WING-552D-AIR-CONTROL-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Oklahoma) [src](https://www.acc.af.mil/Units/)
+          - **633d Air Base Wing** `MIL-USAF-WING-633D-AIR-BASE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Virginia) [src](https://www.acc.af.mil/Units/)
+          - **9th Reconnaissance Wing** `MIL-USAF-WING-9TH-RECONNAISSANCE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.acc.af.mil/Units/)
+          - **55th Wing** `MIL-USAF-WING-55TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nebraska) [src](https://www.acc.af.mil/Units/)
+          - **67th Cyberspace Wing** `MIL-USAF-WING-67TH-CYBERSPACE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.acc.af.mil/Units/)
+          - **70th ISR Wing** `MIL-USAF-WING-70TH-ISR-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Maryland) [src](https://www.acc.af.mil/Units/)
+          - **319th Reconnaissance Wing** `MIL-USAF-WING-319TH-RECONNAISSANCE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: North Dakota) [src](https://www.acc.af.mil/Units/)
+          - **363D ISR Wing** `MIL-USAF-WING-363D-ISR-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Virginia) [src](https://www.acc.af.mil/Units/)
+          - **480th ISR Wing** `MIL-USAF-WING-480TH-ISR-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Virginia) [src](https://www.acc.af.mil/Units/)
+          - **557th Weather Wing** `MIL-USAF-WING-557TH-WEATHER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nebraska) [src](https://www.acc.af.mil/Units/)
+          - **688th Cyber Wing** `MIL-USAF-WING-688TH-CYBER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.acc.af.mil/Units/)
+        - **Air Education and Training Command** `MIL-USAF-AIR-EDUCATION-AND-TRAINING-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Joint Base San Antonio-Randolph) [src](https://www.aetc.af.mil/About-Us/)
+          - **Second Air Force** `MIL-USAF-SECOND-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 **[UNVERIFIED]** (HQ: Keesler Air Force Base) [src](https://www.aetc.af.mil/About-Us/Fact-Sheets/Display/Article/558870/second-air-force/)
+          - **Nineteenth Air Force** `MIL-USAF-NINETEENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 **[UNVERIFIED]** (HQ: Joint Base San Antonio-Randolph) [src](https://www.aetc.af.mil/About-Us/Fact-Sheets/Display/Article/558872/nineteenth-air-force/)
+        - **Air Mobility Command** `MIL-USAF-AIR-MOBILITY-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Scott Air Force Base; component of: MIL-COCOM-TRANSCOM (agent-read)) [src](https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/1517710/air-mobility-command/)
+          - **Eighteenth Air Force** `MIL-USAF-EIGHTEENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Scott Air Force Base) [src](https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/1801428/eighteenth-air-force/)
+          - **Twenty-First Air Force** `MIL-USAF-TWENTY-FIRST-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Joint Base McGuire-Dix-Lakehurst) [src](https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/1517710/air-mobility-command/)
+          - **87th Air Base Wing** `MIL-USAF-WING-87TH-AIR-BASE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Jersey) [src](https://www.amc.af.mil/Units/)
+          - **628th Air Base Wing** `MIL-USAF-WING-628TH-AIR-BASE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Carolina) [src](https://www.amc.af.mil/Units/)
+          - **60th Air Mobility Wing** `MIL-USAF-WING-60TH-AIR-MOBILITY-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.amc.af.mil/Units/)
+          - **305th Air Mobility Wing** `MIL-USAF-WING-305TH-AIR-MOBILITY-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Jersey) [src](https://www.amc.af.mil/Units/)
+          - **375th Air Mobility Wing** `MIL-USAF-WING-375TH-AIR-MOBILITY-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Illinois) [src](https://www.amc.af.mil/Units/)
+          - **515th Air Mobility Operations Wing** `MIL-USAF-WING-515TH-AIR-MOBILITY-OPERATIONS-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Hawaii) [src](https://www.amc.af.mil/Units/)
+          - **19th Airlift Wing** `MIL-USAF-WING-19TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Arkansas) [src](https://www.amc.af.mil/Units/)
+          - **62nd Airlift Wing** `MIL-USAF-WING-62ND-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Washington) [src](https://www.amc.af.mil/Units/)
+          - **89th Airlift Wing** `MIL-USAF-WING-89TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Maryland) [src](https://www.amc.af.mil/Units/)
+          - **317th Airlift Wing** `MIL-USAF-WING-317TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.amc.af.mil/Units/)
+          - **436th Airlift Wing** `MIL-USAF-WING-436TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Delaware) [src](https://www.amc.af.mil/Units/)
+          - **437th Airlift Wing** `MIL-USAF-WING-437TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Carolina) [src](https://www.amc.af.mil/Units/)
+          - **6th Air Refueling Wing** `MIL-USAF-WING-6TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.amc.af.mil/Units/)
+          - **22nd Air Refueling Wing** `MIL-USAF-WING-22ND-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Kansas) [src](https://www.amc.af.mil/Units/)
+          - **92nd Air Refueling Wing** `MIL-USAF-WING-92ND-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Washington) [src](https://www.amc.af.mil/Units/)
+          - **621st Contingency Response Wing** `MIL-USAF-WING-621ST-CONTINGENCY-RESPONSE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Jersey) [src](https://www.amc.af.mil/Units/)
+        - **Air Force Materiel Command** `MIL-USAF-AIR-FORCE-MATERIEL-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Wright-Patterson Air Force Base) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104481/air-force-materiel-command/)
+        - **Air Force Global Strike Command** `MIL-USAF-AIR-FORCE-GLOBAL-STRIKE-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Barksdale Air Force Base) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104462/air-force-global-strike-command-air-forces-strategic-air/)
+          - **Eighth Air Force** `MIL-USAF-EIGHTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Barksdale Air Force Base) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104462/air-force-global-strike-command-air-forces-strategic-air/)
+          - **Twentieth Air Force** `MIL-USAF-TWENTIETH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: F. E. Warren Air Force Base) [src](https://www.afgsc.af.mil/About/Fact-Sheets/Display/Article/4318361/twentieth-air-force/)
+          - **2nd Bomb Wing** `MIL-USAF-WING-2ND-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Louisiana) [src](https://www.afgsc.af.mil/Units/)
+          - **5th Bomb Wing** `MIL-USAF-WING-5TH-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: North Dakota) [src](https://www.afgsc.af.mil/Units/)
+          - **7th Bomb Wing** `MIL-USAF-WING-7TH-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.afgsc.af.mil/Units/)
+          - **28th Bomb Wing** `MIL-USAF-WING-28TH-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Dakota) [src](https://www.afgsc.af.mil/Units/)
+          - **509th Bomb Wing** `MIL-USAF-WING-509TH-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Missouri) [src](https://www.afgsc.af.mil/Units/)
+          - **95th Wing** `MIL-USAF-WING-95TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nebraska) [src](https://www.afgsc.af.mil/Units/)
+          - **90th Missile Wing** `MIL-USAF-WING-90TH-MISSILE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Wyoming) [src](https://www.afgsc.af.mil/Units/)
+          - **91st Missile Wing** `MIL-USAF-WING-91ST-MISSILE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: North Dakota) [src](https://www.afgsc.af.mil/Units/)
+          - **341st Missile Wing** `MIL-USAF-WING-341ST-MISSILE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Montana) [src](https://www.afgsc.af.mil/Units/)
+          - **377th Air Base Wing** `MIL-USAF-WING-377TH-AIR-BASE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Mexico) [src](https://www.afgsc.af.mil/Units/)
+        - **Air Force Special Operations Command** `MIL-USAF-AIR-FORCE-SPECIAL-OPERATIONS-COMMAND` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Hurlburt Field; component of: MIL-COCOM-SOCOM) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104528/air-force-special-operations-command/)
+        - **Air Force Reserve Command** `MIL-USAF-AIR-FORCE-RESERVE-COMMAND` — MAJCOM; 10 U.S.C. 10174 (HQ: Robins Air Force Base) [src](https://www.afrc.af.mil/About-Us/Fact-Sheets/Display/Article/156002/headquarters-air-force-reserve-command/)
+          - **Fourth Air Force** `MIL-USAF-FOURTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: March Air Reserve Base) [src](https://www.afrc.af.mil/About-Us/Fact-Sheets/Display/Article/4444033/4th-air-force-fact-sheet/)
+          - **Tenth Air Force** `MIL-USAF-TENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Naval Air Station Joint Reserve Base Fort Worth) [src](https://www.afrc.af.mil/Units/10af/)
+          - **Twenty-Second Air Force** `MIL-USAF-TWENTY-SECOND-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Dobbins Air Reserve Base) [src](https://www.afrc.af.mil/Units/22af/)
+          - **315th Airlift Wing** `MIL-USAF-WING-315TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: South Carolina) [src](https://www.afrc.af.mil/Units/)
+          - **349th Air Mobility Wing** `MIL-USAF-WING-349TH-AIR-MOBILITY-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.afrc.af.mil/Units/)
+          - **433rd Airlift Wing** `MIL-USAF-WING-433RD-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.afrc.af.mil/Units/)
+          - **434th Air Refueling Wing** `MIL-USAF-WING-434TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Indiana) [src](https://www.afrc.af.mil/Units/)
+          - **439th Airlift Wing** `MIL-USAF-WING-439TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Massachusetts) [src](https://www.afrc.af.mil/Units/)
+          - **445th Airlift Wing** `MIL-USAF-WING-445TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Ohio) [src](https://www.afrc.af.mil/Units/)
+          - **446th Airlift Wing** `MIL-USAF-WING-446TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Washington) [src](https://www.afrc.af.mil/Units/)
+          - **452nd Air Mobility Wing** `MIL-USAF-WING-452ND-AIR-MOBILITY-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.afrc.af.mil/Units/)
+          - **459th Air Refueling Wing** `MIL-USAF-WING-459TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Maryland) [src](https://www.afrc.af.mil/Units/)
+          - **507th Air Refueling Wing** `MIL-USAF-WING-507TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Oklahoma) [src](https://www.afrc.af.mil/Units/)
+          - **512th Airlift Wing** `MIL-USAF-WING-512TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Delaware) [src](https://www.afrc.af.mil/Units/)
+          - **514th Air Wing** `MIL-USAF-WING-514TH-AIR-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New Jersey) [src](https://www.afrc.af.mil/Units/)
+          - **911th Airlift Wing** `MIL-USAF-WING-911TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Pennsylvania) [src](https://www.afrc.af.mil/Units/)
+          - **914th Air Refueling Wing** `MIL-USAF-WING-914TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: New York) [src](https://www.afrc.af.mil/Units/)
+          - **916th Air Refueling Wing** `MIL-USAF-WING-916TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: North Carolina) [src](https://www.afrc.af.mil/Units/)
+          - **927th Air Refueling Wing** `MIL-USAF-WING-927TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.afrc.af.mil/Units/)
+          - **931st Air Refueling Wing** `MIL-USAF-WING-931ST-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Kansas) [src](https://www.afrc.af.mil/Units/)
+          - **940th Air Refueling Wing** `MIL-USAF-WING-940TH-AIR-REFUELING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.afrc.af.mil/Units/)
+          - **94th Airlift Wing** `MIL-USAF-WING-94TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Georgia) [src](https://www.afrc.af.mil/Units/)
+          - **302nd Airlift Wing** `MIL-USAF-WING-302ND-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Colorado) [src](https://www.afrc.af.mil/Units/)
+          - **403rd Wing** `MIL-USAF-WING-403RD-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Mississippi) [src](https://www.afrc.af.mil/Units/)
+          - **908th Flying Training Wing** `MIL-USAF-WING-908TH-FLYING-TRAINING-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Alabama) [src](https://www.afrc.af.mil/Units/)
+          - **910th Airlift Wing** `MIL-USAF-WING-910TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Ohio) [src](https://www.afrc.af.mil/Units/)
+          - **932nd Airlift Wing** `MIL-USAF-WING-932ND-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Illinois) [src](https://www.afrc.af.mil/Units/)
+          - **934th Airlift Wing** `MIL-USAF-WING-934TH-AIRLIFT-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Minnesota) [src](https://www.afrc.af.mil/Units/)
+          - **301st Fighter Wing** `MIL-USAF-WING-301ST-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.afrc.af.mil/Units/)
+          - **307th Bomb Wing** `MIL-USAF-WING-307TH-BOMB-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Louisiana) [src](https://www.afrc.af.mil/Units/)
+          - **419th Fighter Wing** `MIL-USAF-WING-419TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Utah) [src](https://www.afrc.af.mil/Units/)
+          - **442nd Fighter Wing** `MIL-USAF-WING-442ND-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Missouri) [src](https://www.afrc.af.mil/Units/)
+          - **482nd Fighter Wing** `MIL-USAF-WING-482ND-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.afrc.af.mil/Units/)
+          - **919th Special Operations Wing** `MIL-USAF-WING-919TH-SPECIAL-OPERATIONS-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.afrc.af.mil/Units/)
+          - **920th Rescue Wing** `MIL-USAF-WING-920TH-RESCUE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Florida) [src](https://www.afrc.af.mil/Units/)
+          - **926th Wing** `MIL-USAF-WING-926TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Nevada) [src](https://www.afrc.af.mil/Units/)
+          - **940th Wing** `MIL-USAF-WING-940TH-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: California) [src](https://www.afrc.af.mil/Units/)
+          - **944th Fighter Wing** `MIL-USAF-WING-944TH-FIGHTER-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Arizona) [src](https://www.afrc.af.mil/Units/)
+          - **960th Cyberspace Wing** `MIL-USAF-WING-960TH-CYBERSPACE-WING` — wing; 10 U.S.C. 9013, 9062 (HQ: Texas) [src](https://www.afrc.af.mil/Units/)
+        - **Pacific Air Forces** `MIL-USAF-PACIFIC-AIR-FORCES` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Joint Base Pearl Harbor-Hickam; component of: MIL-COCOM-PACOM) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104483/pacific-air-forces/)
+          - **Fifth Air Force** `MIL-USAF-FIFTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Yokota Air Base) [src](https://www.pacaf.af.mil/Info/Leadership/)
+          - **Seventh Air Force** `MIL-USAF-SEVENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Osan Air Base) [src](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/404725/7th-air-force/)
+          - **Eleventh Air Force** `MIL-USAF-ELEVENTH-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Joint Base Elmendorf-Richardson) [src](https://www.pacaf.af.mil/Info/Leadership/)
+        - **U.S. Air Forces in Europe – Air Forces Africa** `MIL-USAF-U-S-AIR-FORCES-IN-EUROPE-AIR-FORCES-AFRICA` — MAJCOM; 10 U.S.C. 9013, 9062 (HQ: Ramstein Air Base; component of: MIL-COCOM-AFRICOM; MIL-COCOM-EUCOM) [src](https://www.usafe.af.mil/About-Us/Fact-Sheets/Display/Article/252923/fact-sheet-usafe-afafrica/)
+          - **Third Air Force** `MIL-USAF-THIRD-AIR-FORCE` — Numbered Air Force; 10 U.S.C. 9013, 9062 (HQ: Ramstein Air Base) [src](https://www.usafe.af.mil/About-Us/Fact-Sheets/Display/Article/252923/fact-sheet-usafe-afafrica/)
+        - **Air National Guard of the United States (reserve component)** `MIL-RC-ANGUS` — reserve component; 10 U.S.C. 10101, 10111 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Air Force Reserve (reserve component)** `MIL-RC-USAFR` — reserve component; 10 U.S.C. 10101, 10110 [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+        - **Air Force wing -> group -> squadron (generic echelon; wings not itemized this round)** `MIL-GEN-USAF-WING` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+      - **U.S. Space Force** `MIL-USSF` — service; 10 U.S.C. 9081 [src](https://www.spaceforce.mil/About-Us/Leadership/)
+        - _Chief of Space Operations_ `MIL-S-USSF-CHIEF-OF-SPACE-OPERATIONS`: Douglas A. Schiess
+        - _Vice Chief of Space Operations_ `MIL-S-USSF-VICE-CHIEF-OF-SPACE-OPERATIONS`: Shawn N. Bratton
+        - _Chief Master Sgt. of the Space Force_ `MIL-S-USSF-CHIEF-MASTER-SGT-OF-THE-SPACE-FORCE`: John F. Bentivegna
+        - _Deputy Chief of Space Operations for Strategy, Plans, Programs and Requirements_ `MIL-S-USSF-DEPUTY-CHIEF-OF-SPACE-OPERATIONS-FOR-STRATEG`: David N. Miller Jr.
+        - _Deputy Chief of Space Operations for Intelligence_ `MIL-S-USSF-DEPUTY-CHIEF-OF-SPACE-OPERATIONS-FOR-INTELLI`: position only
+        - _Deputy Chief of Space Operations for Cyber and Data_ `MIL-S-USSF-DEPUTY-CHIEF-OF-SPACE-OPERATIONS-FOR-CYBER-A`: position only [UNVERIFIED]
+        - _Deputy Chief of Space Operations for Personnel_ `MIL-S-USSF-DEPUTY-CHIEF-OF-SPACE-OPERATIONS-FOR-PERSONN`: position only [UNVERIFIED]
+        - _Deputy Chief of Space Operations for Operations_ `MIL-S-USSF-DEPUTY-CHIEF-OF-SPACE-OPERATIONS-FOR-OPERATI`: position only [UNVERIFIED]
+        - **U.S. Space Force Combat Forces Command (CFC)** `MIL-USSF-CFC` — field command (FLDCOM); 10 U.S.C. 9081; 9013 (SecAF organizing authority) (HQ: Peterson Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/Biographies/Display/Article/4326384/gregory-j-gagnon)
+          - _Commander, U.S. Space Force Combat Forces Command (CFC)_ `MIL-S-USSF-CFC-COMMANDER`: Gregory J. Gagnon
+          - **Mission Delta 2 - Space Domain Awareness** `MIL-USSF-MD2` — delta; 10 U.S.C. 9081 (HQ: Peterson Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878122/mission-delta-2-space-domain-awareness)
+          - **Mission Delta 3 - Space Electromagnetic Warfare** `MIL-USSF-MD3` — delta; 10 U.S.C. 9081 (HQ: Peterson Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878152/mission-delta-3-space-electromagnetic-warfare)
+          - **Mission Delta 4 - Missile Warning & Tracking** `MIL-USSF-MD4` — delta; 10 U.S.C. 9081 (HQ: Buckley Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878161/mission-delta-4-missile-warning-tracking)
+          - **Mission Delta 6 - Cyberspace Warfare** `MIL-USSF-MD6` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878167/mission-delta-6-cyberspace-warfare)
+          - **Mission Delta 8 - Satellite Communications** `MIL-USSF-MD8` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878181/mission-delta-8-satellite-communications)
+          - **Mission Delta 9 - Orbital Warfare** `MIL-USSF-MD9` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878188/mission-delta-9-orbital-warfare)
+          - **Mission Delta 31 - PNT & SCN Integrated Mission Delta** `MIL-USSF-MD31` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878190/mission-delta-31-pnt-scn-integrated-mission-delta)
+          - **Space Delta 7 - Intelligence, Surveillance, Reconnaissance & Targeting** `MIL-USSF-SD7` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Peterson Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/3878174/space-delta-7-intelligence-surveillance-and-reconnaissance-isr-and-targeting)
+          - **Space Base Delta 1 - Mission Support** `MIL-USSF-SBD1` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Peterson Space Force Base, Colorado) [src](https://www.spaceforce.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/3738204/space-base-delta-1/)
+          - **Space Base Delta 2 - Mission Support** `MIL-USSF-SBD2` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Buckley Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/4380946/cfc-deltas-and-squadrons-infographic)
+          - **Space Base Delta 41 - Mission Support** `MIL-USSF-SBD41` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Schriever Space Force Base, Colorado) [src](https://www.ussf-cfc.spaceforce.mil/About-Us/Fact-Sheets/Display/Article/4380946/cfc-deltas-and-squadrons-infographic)
+        - **Space Systems Command (SSC)** `MIL-USSF-SSC` — field command (FLDCOM); 10 U.S.C. 9081; 9013 (SecAF organizing authority) (HQ: Los Angeles Air Force Base, California) [src](https://www.spaceforce.mil/Biographies/Display/Article/2830789/philip-a-garrant/)
+          - _Commander, Space Systems Command (SSC)_ `MIL-S-USSF-SSC-COMMANDER`: Philip A. Garrant
+          - **Space Base Delta 3 - Mission Support Delta** `MIL-USSF-SBD3` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.losangeles.spaceforce.mil/About-Us/Leadership/Display/Article/4560651/steven-slagle)
+          - **Space Launch Delta 30 - West Coast Launch Range** `MIL-USSF-SLD30` — delta; 10 U.S.C. 9081 (HQ: Vandenberg Space Force Base, California) [src](https://www.vandenberg.spaceforce.mil/About-Us/Leadership/Display/Article/3481331/james-t-horne-iii/)
+          - **Space Launch Delta 45 - East Coast Launch Range** `MIL-USSF-SLD45` — delta; 10 U.S.C. 9081 (HQ: Patrick Space Force Base, Florida) [src](https://www.patrick.spaceforce.mil/Units/Space-Launch-Delta-45/)
+          - **System Delta 80 - Assured Access to Space** `MIL-USSF-SYD80` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/Newsroom/Article/4357732/nro-successfully-launches-nrol-77-mission-through-national-security-space-launc)
+          - **System Delta 81 - Enterprise Infrastructure and Operational Test and Training** `MIL-USSF-SYD81` — delta; 10 U.S.C. 9081 (HQ: Peterson Space Force Base, Colorado) [src](https://www.ssc.spaceforce.mil/About-Us/Leadership/Display/Article/4631596/margaret-a-sullivan)
+          - **System Delta 84 - Space-Based Missile Warning & Tracking** `MIL-USSF-SYD84` — delta; 10 U.S.C. 9081 (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/About-Us/Leadership/Display/Article/4640856/kenneth-smith)
+          - **System Delta 85 - Battle Management, Command, Control, Communications and Space Intelligence** `MIL-USSF-SYD85` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Peterson Space Force Base, Colorado) [src](https://www.ssc.spaceforce.mil/About-Us/Leadership/Display/Article/4631604/jason-e-west)
+          - **System Delta 88 - Satellite Communications** `MIL-USSF-SYD88` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/Newsroom/Article/4532306/system-delta-88-welcomes-new-commander-to-lead-57b-satellite-communications-pro)
+          - **System Delta 89 - Space Combat Power** `MIL-USSF-SYD89` — delta; 10 U.S.C. 9081 (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/Newsroom/Article/4371894/space-systems-command-stands-up-space-combat-power-system-delta)
+          - **System Delta 810 - Space-Based Sensing & Targeting** `MIL-USSF-SYD810` — delta; 10 U.S.C. 9081 (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/About-Us/Leadership/Display/Article/4631635/nathan-p-vosters)
+          - **System Delta 831 - Navigation Warfare & Positioning, Navigation and Timing** `MIL-USSF-SYD831` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Los Angeles Air Force Base, El Segundo, California) [src](https://www.ssc.spaceforce.mil/About-Us/Leadership/Display/Article/4631553/neil-b-barnas)
+        - **Space Training and Readiness Command (STARCOM)** `MIL-USSF-STARCOM` — field command (FLDCOM); 10 U.S.C. 9081; 9013 (SecAF organizing authority) (HQ: Patrick Space Force Base, Florida) [src](https://www.starcom.spaceforce.mil/About-Us/Senior-Leaders/Display/Article/2824814/james-e-smith/)
+          - _Commander, Space Training and Readiness Command (STARCOM)_ `MIL-S-USSF-STARCOM-COMMANDER`: position only
+          - **Space Delta 1 - Accessions** `MIL-USSF-DEL1` — delta; 10 U.S.C. 9081 (HQ: Vandenberg Space Force Base, California) [src](https://www.starcom.spaceforce.mil/About-Us/Senior-Leaders/Display/Article/3494172/krista-n-st-romain/)
+          - **Space Delta 10 - Doctrine & Wargaming** `MIL-USSF-DEL10` — delta; 10 U.S.C. 9081 (HQ: Patrick Space Force Base, Florida) [src](https://www.starcom.spaceforce.mil/About-Us/Senior-Leaders/Display/Article/3880812/leah-c-shubin/)
+          - **Space Delta 11 - Range & Aggressors** `MIL-USSF-DEL11` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.starcom.spaceforce.mil/About-Us/Senior-Leaders/Display/Article/3494654/colonel-agustin-carrero/)
+          - **Space Delta 12 - Test & Evaluation** `MIL-USSF-DEL12` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.starcom.spaceforce.mil/About-Us/Senior-Leaders/Display/Article/3823780/anna-gunn-golkin/)
+          - **Space Delta 13 - Education** `MIL-USSF-DEL13` — delta; 10 U.S.C. 9081 **[UNVERIFIED]** (HQ: Joint Base Andrews, Maryland [UNVERIFIED]) [src](https://www.starcom.spaceforce.mil/About-Us/Units/Space-Delta-13-Education/)
+        - **U.S. Space Forces - Space (S4S)** `MIL-USSF-S4S` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Vandenberg Space Force Base, California; component of: MIL-COCOM-SPACECOM) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Space/)
+          - _Commander, U.S. Space Forces - Space and Combined Joint Force Space Component, U.S. Space Forces - Space (S4S)_ `MIL-S-USSF-S4S-COMMANDER`: Dennis O. Bythewood
+          - **Space Delta 5 - Combined Space Operations Center (CSpOC)** `MIL-USSF-DEL5` — delta; 10 U.S.C. 9081 (HQ: Vandenberg Space Force Base, California) [src](https://www.spaceforces-space.mil/About-S4S/Warfighting-Units/CSpOC-Combined-Space-Operations-Center/)
+          - **Space Delta 15 - National Space Defense Center (NSDC)** `MIL-USSF-DEL15` — delta; 10 U.S.C. 9081 (HQ: Schriever Space Force Base, Colorado) [src](https://www.spaceforces-space.mil/About-S4S/Warfighting-Units/NSDC-National-Space-Defense-Center/)
+        - **U.S. Space Forces - Central (SPACEFOR-CENTRAL)** `MIL-USSF-SPACEFOR-CENTRAL` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: MacDill Air Force Base, Florida; component of: MIL-COCOM-CENTCOM) [src](https://www.spaceforce.mil/Biographies/Display/Article/4402251/todd-j-benson/)
+          - _Commander, U.S. Space Forces - Central (SPACEFOR-CENTRAL)_ `MIL-S-USSF-SPACEFOR-CENTRAL-COMMANDER`: position only
+        - **U.S. Space Forces - Indo-Pacific (USSPACEFOR-INDOPAC)** `MIL-USSF-SPACEFOR-PACIFIC` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Joint Base Pearl Harbor-Hickam, Hawaii; component of: MIL-COCOM-PACOM) [src](https://www.spaceforce.mil/Biographies/Display/Article/3800668/brian-a-denaro/)
+          - _Commander, U.S. Space Forces - Pacific (SPACEFOR-PACIFIC)_ `MIL-S-USSF-SPACEFOR-PACIFIC-COMMANDER`: position only
+          - **U.S. Space Forces - Korea (SPACEFOR-KOR)** `MIL-USSF-SPACEFOR-KOR` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Osan Air Base, Republic of Korea; component of: MIL-COCOM-PACOM (via SPACEFOR-PACIFIC; supports U.S. Forces Korea)) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Pacific/US-Space-Forces-Korea/)
+            - _Commander, U.S. Space Forces - Korea (SPACEFOR-KOR)_ `MIL-S-USSF-SPACEFOR-KOR-COMMANDER`: position only [UNVERIFIED]
+          - **U.S. Space Forces - Japan (USSPACEFOR-JPN)** `MIL-USSF-USSPACEFOR-JPN` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Yokota Air Base, Japan; component of: MIL-COCOM-PACOM (via SPACEFOR-PACIFIC; supports U.S. Forces Japan)) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Pacific/US-Space-Forces-Japan/)
+            - _Commander, U.S. Space Forces - Japan (USSPACEFOR-JPN)_ `MIL-S-USSF-USSPACEFOR-JPN-COMMANDER`: position only [UNVERIFIED]
+        - **U.S. Space Forces - Europe & Africa (SPACEFOREUR-AF)** `MIL-USSF-SPACEFOREUR-AF` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Ramstein Air Base, Germany; component of: MIL-COCOM-EUCOM; MIL-COCOM-AFRICOM) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Europe-Africa/)
+          - _Commander, U.S. Space Forces - Europe and Space Forces Africa, U.S. Space Forces - Europe & Africa (SPACEFOREUR-AF)_ `MIL-S-USSF-SPACEFOREUR-AF-COMMANDER`: position only [UNVERIFIED]
+        - **U.S. Space Forces - Northern (SPACEFOR-NORTH)** `MIL-USSF-SPACEFOR-NORTH` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Peterson Space Force Base, Colorado Springs, Colorado; component of: MIL-COCOM-NORTHCOM) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Northern/)
+          - _Commander, U.S. Space Forces - Northern (SPACEFOR-NORTH)_ `MIL-S-USSF-SPACEFOR-NORTH-COMMANDER`: position only [UNVERIFIED]
+        - **U.S. Space Forces - Southern (USSPACEFOR-SOUTH)** `MIL-USSF-USSPACEFOR-SOUTH` — service component field command; 10 U.S.C. 9081; 10 U.S.C. 162 (forces assigned to combatant commands) (HQ: Davis-Monthan Air Force Base, Arizona; component of: MIL-COCOM-SOUTHCOM) [src](https://www.spaceforce.mil/About-Us/-Space-Force-Components/US-Space-Forces-Southern/)
+          - _Commander, U.S. Space Forces - Southern (USSPACEFOR-SOUTH)_ `MIL-S-USSF-USSPACEFOR-SOUTH-COMMANDER`: position only [UNVERIFIED]
+        - **Space Development Agency (SDA)** `MIL-USSF-SDA` — direct reporting unit; 10 U.S.C. 9087 [src](https://www.sda.mil/home/leadership/)
+        - **Space Rapid Capabilities Office (SpaceRCO)** `MIL-USSF-SPACERCO` — direct reporting unit; 10 U.S.C. 9081 (HQ: Albuquerque, New Mexico) [src](https://www.spaceforce.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2332565/space-rapid-capabilities-office/)
+        - **Office of the Chief of Space Operations (Space Staff)** `MIL-USSF-SPACESTAFF` — service headquarters; 10 U.S.C. 9084-9085 [src](https://www.spaceforce.mil/About-Us/Leadership/)
+        - **Space Force Element to the National Reconnaissance Office (subordinate deltas not mapped)** `MIL-USSF-SFELM-NRO` — service element; 10 U.S.C. 9081 **[UNVERIFIED]** [src](https://www.nro.gov/)
+        - **Space Force squadron (generic echelon under deltas; squadrons not itemized this round)** `MIL-GEN-USSF-SQ` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+        - **U.S. Space Forces Special Operations Command (SPACEFOR-SOC)** `MIL-USSF-SPACEFOR-SOC` — COCOM service component; 10 U.S.C. 162 (component of: MIL-COCOM-SOCOM) [src](https://www.socom.mil/)
+    - **U.S. Africa Command** `MIL-COCOM-AFRICOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Africa Command_ `MIL-S-COCOM-AFRICOM-COMMANDER`: Dagvin R.M. Anderson
+      - _Deputy Commander, U.S. Africa Command_ `MIL-S-COCOM-AFRICOM-DEPUTY-COMMANDER`: John W. Brennan, Jr.
+      - _Command Senior Enlisted Leader, U.S. Africa Command_ `MIL-S-COCOM-AFRICOM-SENIOR-ENLISTED-LEADER`: Garric M. Banfield
+      - **Combined Joint Task Force-Horn of Africa (CJTF-HOA)** `MIL-COCOM-AFRICOM-CJTF-HOA` — joint task force; 10 U.S.C. 161, 164 [src](https://www.africom.mil/about-the-command/our-team)
+      - **U.S. Special Operations Command Africa (SOCAFRICA)** `MIL-COCOM-AFRICOM-SOCAFRICA` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) **[UNVERIFIED]** [src](https://www.africom.mil/about-the-command/our-team)
+    - **U.S. Central Command** `MIL-COCOM-CENTCOM` — combatant command; 10 U.S.C. 161 (HQ: MacDill AFB, Florida) [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Central Command_ `MIL-S-COCOM-CENTCOM-COMMANDER`: Brad Cooper
+      - _Deputy Commander, U.S. Central Command_ `MIL-S-COCOM-CENTCOM-DEPUTY-COMMANDER`: Patrick D. Frank
+      - _Senior Enlisted Leader, U.S. Central Command_ `MIL-S-COCOM-CENTCOM-SENIOR-ENLISTED-LEADER`: Lateef N. Compton
+    - **U.S. Cyber Command** `MIL-COCOM-CYBERCOM` — combatant command; 10 U.S.C. 161, 167b [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Cyber Command_ `MIL-S-COCOM-CYBERCOM-COMMANDER`: Joshua M. Rudd
+      - _Deputy Commander, U.S. Cyber Command_ `MIL-S-COCOM-CYBERCOM-DEPUTY-COMMANDER`: Lorna M. Mahlock
+      - _Senior Enlisted Leader, U.S. Cyber Command_ `MIL-S-COCOM-CYBERCOM-SENIOR-ENLISTED-LEADER`: Kenneth M. Bruce, Jr.
+      - **Cyber National Mission Force (CNMF)** `MIL-COCOM-CYBERCOM-CNMF` — subordinate command; 10 U.S.C. 161, 164 [src](https://www.cybercom.mil/Components/)
+      - **Department of Defense Cyber Defense Command (DCDC; formerly JFHQ-DODIN)** `MIL-COCOM-CYBERCOM-DCDC` — subordinate command; 10 U.S.C. 161, 164 [src](https://www.cybercom.mil/Components/)
+    - **U.S. European Command** `MIL-COCOM-EUCOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander (also NATO Supreme Allied Commander Europe), U.S. European Command_ `MIL-S-COCOM-EUCOM-COMMANDER`: Alexus G. Grynkewich
+      - _Deputy Commander, U.S. European Command_ `MIL-S-COCOM-EUCOM-DEPUTY-COMMANDER`: Curtis D. Taylor
+      - _Senior Enlisted Leader, U.S. European Command_ `MIL-S-COCOM-EUCOM-SENIOR-ENLISTED-LEADER`: TJ Holland
+      - **U.S. Special Operations Command Europe (SOCEUR)** `MIL-COCOM-EUCOM-SOCEUR` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) (HQ: Stuttgart, Germany) [src](https://www.eucom.mil/about-the-command/our-forces)
+    - **U.S. Pacific Command (war.gov label; previously U.S. Indo-Pacific Command)** `MIL-COCOM-PACOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Pacific Command_ `MIL-S-COCOM-PACOM-COMMANDER`: Samuel Paparo
+      - _Deputy Commander, U.S. Pacific Command_ `MIL-S-COCOM-PACOM-DEPUTY-COMMANDER`: George B. Rowell
+      - _Senior Enlisted Advisor, U.S. Pacific Command_ `MIL-S-COCOM-PACOM-SENIOR-ENLISTED-LEADER`: Eric D. Cook
+      - **U.S. Forces Korea (USFK)** `MIL-COCOM-PACOM-USFK` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) [src](https://www.pacom.mil/About-US-PACOM/Components/)
+      - **U.S. Forces Japan (USFJ)** `MIL-COCOM-PACOM-USFJ` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) [src](https://www.pacom.mil/About-US-PACOM/Components/)
+      - **Special Operations Command Pacific (SOCPAC)** `MIL-COCOM-PACOM-SOCPAC` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) [src](https://www.pacom.mil/About-US-PACOM/Components/)
+      - **Joint Interagency Task Force West (JIATF West)** `MIL-COCOM-PACOM-JIATF-WEST` — joint task force; 10 U.S.C. 161, 164 [src](https://www.pacom.mil/About-US-PACOM/Components/)
+      - **Joint Task Force-Micronesia** `MIL-COCOM-PACOM-JTF-MICRONESIA` — joint task force; 10 U.S.C. 161, 164 [src](https://www.pacom.mil/JTF-Micronesia/)
+      - **Joint Task Force - Red Hill** `MIL-COCOM-PACOM-JTF-RED-HILL` — joint task force; 10 U.S.C. 161, 164 **[UNVERIFIED]** [src](https://www.pacom.mil/JTF-Red-Hill/)
+    - **U.S. Northern Command** `MIL-COCOM-NORTHCOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander (also Commander, NORAD), U.S. Northern Command_ `MIL-S-COCOM-NORTHCOM-COMMANDER`: Gregory M. Guillot
+      - _Deputy Commander, U.S. Northern Command_ `MIL-S-COCOM-NORTHCOM-DEPUTY-COMMANDER`: Joseph F. Jarrard
+      - _Command Senior Enlisted Leader (NORAD and USNORTHCOM), U.S. Northern Command_ `MIL-S-COCOM-NORTHCOM-SENIOR-ENLISTED-LEADER`: John G. Storms
+      - **U.S. Special Operations Command North (SOCNORTH)** `MIL-COCOM-NORTHCOM-SOCNORTH` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) [src](https://www.northcom.mil/About/)
+      - **Joint Task Force Civil Support (JTF-CS)** `MIL-COCOM-NORTHCOM-JTF-CS` — joint task force; 10 U.S.C. 161, 164 [src](https://www.northcom.mil/About/)
+      - **Joint Task Force North (JTF-N)** `MIL-COCOM-NORTHCOM-JTF-N` — joint task force; 10 U.S.C. 161, 164 [src](https://www.northcom.mil/About/)
+      - **Joint Task Force - National Capital Region (JTF-NCR)** `MIL-COCOM-NORTHCOM-JTF-NCR` — joint task force; 10 U.S.C. 161, 164 [src](https://www.northcom.mil/About/)
+      - **Joint Task Force - Gold** `MIL-COCOM-NORTHCOM-JTF-GOLD` — joint task force; 10 U.S.C. 161, 164 [src](https://www.northcom.mil/About/)
+      - **North American Aerospace Defense Command (NORAD) - binational U.S.-Canada command** `MIL-NORAD` — binational command; NORAD Agreement (treaty-level executive agreement; text not cross-referenced this round) [src](https://www.northcom.mil/Leadership/)
+    - **U.S. Southern Command** `MIL-COCOM-SOUTHCOM` — combatant command; 10 U.S.C. 161 (HQ: Doral, Florida) [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Southern Command_ `MIL-S-COCOM-SOUTHCOM-COMMANDER`: Francis L. Donovan
+      - _Deputy Commander, U.S. Southern Command_ `MIL-S-COCOM-SOUTHCOM-DEPUTY-COMMANDER`: Clair A. Gill
+      - _Command Senior Enlisted Leader, U.S. Southern Command_ `MIL-S-COCOM-SOUTHCOM-SENIOR-ENLISTED-LEADER`: Raymond S. Harris
+      - **Joint Task Force-Bravo (JTF-Bravo)** `MIL-JTF-BRAVO` — joint task force; 10 U.S.C. 161, 164 **[UNVERIFIED]** (component of: MIL-COCOM-SOUTHCOM) [src](https://www.jtfb.southcom.mil/)
+      - **Joint Task Force Guantanamo (JTF-GTMO)** `MIL-JTF-GUANTANAMO` — joint task force; 10 U.S.C. 161, 164 **[UNVERIFIED]** (component of: MIL-COCOM-SOUTHCOM) [src](https://www.southcom.mil/About/SOUTHCOM-Components-and-Units/)
+      - **Joint Interagency Task Force South (JIATF-South)** `MIL-JIATF-SOUTH` — joint task force; 10 U.S.C. 161, 164 **[UNVERIFIED]** (component of: MIL-COCOM-SOUTHCOM) [src](https://www.southcom.mil/About/SOUTHCOM-Components-and-Units/)
+    - **U.S. Space Command** `MIL-COCOM-SPACECOM` — combatant command; 10 U.S.C. 161 (HQ: Colorado Springs, Colorado) [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Space Command_ `MIL-S-COCOM-SPACECOM-COMMANDER`: Stephen N. Whiting
+      - _Deputy Commander, U.S. Space Command_ `MIL-S-COCOM-SPACECOM-DEPUTY-COMMANDER`: Richard L. Zellmann
+      - _Senior Enlisted Leader_ `MIL-S-COCOM-SPACECOM-SENIOR-ENLISTED-LEADER`: Jacob C. Simmons
+    - **U.S. Special Operations Command** `MIL-COCOM-SOCOM` — combatant command; 10 U.S.C. 161, 167 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Special Operations Command_ `MIL-S-COCOM-SOCOM-COMMANDER`: Frank M. Bradley
+      - _Deputy Commander, U.S. Special Operations Command_ `MIL-S-COCOM-SOCOM-DEPUTY-COMMANDER`: Sean M. Farrell
+      - _Senior Enlisted Leader, U.S. Special Operations Command_ `MIL-S-COCOM-SOCOM-SENIOR-ENLISTED-LEADER`: Andrew J. Krogman
+      - **Joint Special Operations Command (JSOC)** `MIL-COCOM-SOCOM-JSOC` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) [src](https://www.socom.mil/ussocom-enterprise/components/joint-special-operations-command)
+      - **U.S. Special Operations Command Central (SOCCENT)** `MIL-COCOM-SOCOM-SOCCENT` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) (HQ: MacDill Air Force Base, Florida; component of: MIL-COCOM-CENTCOM) [src](https://www.socom.mil/soccent/Pages/Home.aspx)
+      - **U.S. Special Operations Command South (SOCSOUTH)** `MIL-COCOM-SOCOM-SOCSOUTH` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) (HQ: Homestead Air Reserve Base, Florida; component of: MIL-COCOM-SOUTHCOM) [src](https://www.socom.mil/latest-factbook)
+      - **U.S. Special Operations Command Korea (SOCKOR)** `MIL-COCOM-SOCOM-SOCKOR` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) (HQ: Camp Humphreys, South Korea; component of: MIL-COCOM-PACOM) [src](https://www.socom.mil/latest-factbook)
+    - **U.S. Strategic Command** `MIL-COCOM-STRATCOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Strategic Command_ `MIL-S-COCOM-STRATCOM-COMMANDER`: Richard A. Correll
+      - _Deputy Commander, U.S. Strategic Command_ `MIL-S-COCOM-STRATCOM-DEPUTY-COMMANDER`: Michael J. Lutton
+      - _Command Senior Enlisted Leader, U.S. Strategic Command_ `MIL-S-COCOM-STRATCOM-SENIOR-ENLISTED-LEADER`: JoAnn Naumann
+      - _Joint Forces Air Component Commander (JFACC), U.S. Strategic Command_ `MIL-S-COCOM-STRATCOM-JOINT-FORCES-AIR-COMPONENT-COMMANDER-U-S-STR`: Stephen L. Davis
+      - _Commander, Joint Force Maritime Component Command (JFMCC), U.S. Strategic Command_ `MIL-S-COCOM-STRATCOM-COMMANDER-JOINT-FORCE-MARITIME-COMPONENT-COM`: Karl Thomas
+    - **U.S. Transportation Command** `MIL-COCOM-TRANSCOM` — combatant command; 10 U.S.C. 161 [src](https://www.war.gov/About/Combatant-Commands/)
+      - _Commander, U.S. Transportation Command_ `MIL-S-COCOM-TRANSCOM-COMMANDER`: Randall Reed
+      - _Deputy Commander, U.S. Transportation Command_ `MIL-S-COCOM-TRANSCOM-DEPUTY-COMMANDER`: Jered P. Helwig
+      - _Senior Enlisted Leader, U.S. Transportation Command_ `MIL-S-COCOM-TRANSCOM-SENIOR-ENLISTED-LEADER`: Brian Kruzelnick
+      - **Joint Enabling Capabilities Command (JECC)** `MIL-COCOM-TRANSCOM-JECC` — subordinate unified command; 10 U.S.C. 161, 164 (sub-unified per UCP) **[UNVERIFIED]** [src](https://www.ustranscom.mil/pages/a81vedvfaa925mq53vzaj1ur)
+    - **Defense Agencies (18, per 2026 Order of Precedence)** `MIL-DAG` — agency group; 10 U.S.C. 191-193 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Advanced Research Projects Agency (DARPA)** `MIL-AG-DARPA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Commissary Agency (DeCA)** `MIL-AG-DECA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Contract Audit Agency (DCAA)** `MIL-AG-DCAA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Contract Management Agency (DCMA)** `MIL-AG-DCMA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Counterintelligence and Security Agency (DCSA)** `MIL-AG-DCSA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Finance and Accounting Service (DFAS)** `MIL-AG-DFAS` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Health Agency (DHA)** `MIL-AG-DHA` — defense agency; 10 U.S.C. 191; 10 U.S.C. 1073c [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Information Systems Agency (DISA)** `MIL-AG-DISA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Intelligence Agency (DIA)** `MIL-AG-DIA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Legal Services Agency (DLSA)** `MIL-AG-DLSA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Logistics Agency (DLA)** `MIL-AG-DLA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense POW/MIA Accounting Agency (DPAA)** `MIL-AG-DPAA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Security Cooperation Agency (DSCA)** `MIL-AG-DSCA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Threat Reduction Agency (DTRA)** `MIL-AG-DTRA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Missile Defense Agency (MDA)** `MIL-AG-MDA` — defense agency; 10 U.S.C. 191; 10 U.S.C. 5502 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **National Geospatial-Intelligence Agency (NGA)** `MIL-AG-NGA` — defense agency; 10 U.S.C. 191; 10 U.S.C. 441 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Pentagon Force Protection Agency (PFPA)** `MIL-AG-PFPA` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Technology Support Office (TSO)** `MIL-AG-TSO` — defense agency; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **National Security Agency/Central Security Service (NSA/CSS)** `MIL-AG-NSA` — defense intelligence component; 50 U.S.C. 3038 (SecWar NIP responsibilities); NSA Act of 1959 (50 U.S.C. 3601 et seq.) [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **National Reconnaissance Office (NRO)** `MIL-AG-NRO` — defense intelligence component; 50 U.S.C. 3038 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+        - _Director, NRO_ `MIL-S-AG-NRO-DIRECTOR-NRO`: people map P08731
+    - **DoW Field Activities (10, per 2026 Order of Precedence)** `MIL-FAG` — field activity group; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Innovation Unit (DIU)** `MIL-FA-DIU` — field activity; 10 U.S.C. 191; 10 U.S.C. 4127 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Technical Information Center (DTIC)** `MIL-FA-DTIC` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Defense Technology Security Administration (DTSA)** `MIL-FA-DTSA` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **DoW Education Activity (DoWEA)** `MIL-FA-DOWEA` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **DoW Test Resource Management Center (TRMC)** `MIL-FA-TRMC` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Office of Local Defense Community Cooperation (OLDCC)** `MIL-FA-OLDCC` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Personnel Readiness Management Activity (PRMA)** `MIL-FA-PRMA` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Strategic Capabilities Office (SCO)** `MIL-FA-SCO` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **War Media Activity (WMA)** `MIL-FA-WMA` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+      - **Washington Headquarters Services (WHS)** `MIL-FA-WHS` — field activity; 10 U.S.C. 191 [src](https://dam.defense.gov/Portals/47/Documents/Publications/Knowledge_Base/Department%20of%20War%20Order%20of%20Precedence%202026.pdf?ver=spiH8bSdbLWAvZ4ceOyAMA%3D%3D)
+- **Department of Homeland Security (Coast Guard's department in peacetime)** `MIL-DHS` — department; 6 U.S.C. 111; 14 U.S.C. 103(a) [src](https://www.uscg.mil/Units/Organization/)
+  - **U.S. Coast Guard** `MIL-USCG` — service; 14 U.S.C. 101-103 [src](https://www.uscg.mil/Units/Organization/)
+    - _Commandant, U.S. Coast Guard_ `MIL-S-USCG-COMMANDANT-U-S-COAST-GUARD`: Kevin E. Lunday
+    - _Vice Commandant, U.S. Coast Guard_ `MIL-S-USCG-VICE-COMMANDANT-U-S-COAST-GUARD`: Thomas G. Allan Jr
+    - _Master Chief Petty Officer of the Coast Guard_ `MIL-S-USCG-MASTER-CHIEF-PETTY-OFFICER-OF-THE-COAST-GUAR`: Phillip N. Waldron
+    - **U.S. Coast Guard Atlantic Area** `MIL-USCG-ATLANTIC-AREA` — area; 14 U.S.C. 504 [src](https://www.atlanticarea.uscg.mil/)
+      - **U.S. Coast Guard Northeast District** `MIL-USCG-NORTHEAST-DISTRICT` — district; 14 U.S.C. 504 (HQ: Boston, Massachusetts) [src](https://www.atlanticarea.uscg.mil/Our-Organization/Northeast-District/)
+      - **U.S. Coast Guard East District** `MIL-USCG-EAST-DISTRICT` — district; 14 U.S.C. 504 (HQ: Portsmouth, Virginia) [src](https://www.atlanticarea.uscg.mil/Our-Organization/East-District/)
+      - **U.S. Coast Guard Southeast District** `MIL-USCG-SOUTHEAST-DISTRICT` — district; 14 U.S.C. 504 (HQ: Miami, Florida) [src](https://www.atlanticarea.uscg.mil/Our-Organization/Southeast-District/)
+      - **U.S. Coast Guard Heartland District** `MIL-USCG-HEARTLAND-DISTRICT` — district; 14 U.S.C. 504 (HQ: New Orleans, Louisiana) [src](https://www.atlanticarea.uscg.mil/Our-Organization/Heartland-District/)
+      - **U.S. Coast Guard Great Lakes District** `MIL-USCG-GREAT-LAKES-DISTRICT` — district; 14 U.S.C. 504 (HQ: Cleveland, Ohio) [src](https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/)
+    - **U.S. Coast Guard Pacific Area** `MIL-USCG-PACIFIC-AREA` — area; 14 U.S.C. 504 (HQ: Alameda, California; component of: MIL-COCOM-PACOM) [src](https://www.pacificarea.uscg.mil/Our-Organization/Southwest-District/)
+      - **U.S. Coast Guard Southwest District** `MIL-USCG-SOUTHWEST-DISTRICT` — district; 14 U.S.C. 504 (HQ: Alameda, California) [src](https://www.pacificarea.uscg.mil/Our-Organization/Southwest-District/)
+      - **U.S. Coast Guard Northwest District** `MIL-USCG-NORTHWEST-DISTRICT` — district; 14 U.S.C. 504 (HQ: Seattle, Washington) [src](https://www.pacificarea.uscg.mil/Our-Organization/Northwest-District/)
+      - **U.S. Coast Guard Oceania District** `MIL-USCG-OCEANIA-DISTRICT` — district; 14 U.S.C. 504 (HQ: Honolulu, Hawaii) [src](https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/)
+      - **U.S. Coast Guard Arctic District** `MIL-USCG-ARCTIC-DISTRICT` — district; 14 U.S.C. 504 [src](https://www.pacificarea.uscg.mil/Our-Organization/Arctic-District/)
+    - **Deputy Commandant for Mission Support** `MIL-USCG-DEPUTY-COMMANDANT-FOR-MISSION-SUPPORT` — headquarters command; 14 U.S.C. 504 [src](https://www.dcms.uscg.mil/)
+      - **Force Readiness Command (FORCECOM)** `MIL-USCG-FORCE-READINESS-COMMAND` — headquarters command; 14 U.S.C. 504 [src](https://www.forcecom.uscg.mil/)
+    - **Coast Guard Reserve (reserve component)** `MIL-RC-USCGR` — reserve component; 10 U.S.C. 10101(7) [src](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title10-section10101&num=0&edition=prelim)
+    - **Coast Guard sector / air station / cutter (generic echelon; not itemized)** `MIL-GEN-USCG-SECTOR` — generic echelon; no statute cited **[UNVERIFIED]** [src](https://www.jcs.mil/Doctrine/DOD-Terminology/)
+
+## Generic echelons (definitions, not unit lists)
+
+Where this round did not pull a public unit list, the map carries a generic echelon node (`MIL-GEN-*`, UNVERIFIED by design):
+
+| Service | Echelon ladder (largest to smallest, as commonly published by the services) |
+|---|---|
+| Army | Army service component / ACOM → corps → division → brigade (BCT) → battalion → company → platoon → squad |
+| Navy | Fleet command → numbered fleet → task force / strike group (carrier or expeditionary) → squadron → ship |
+| Marine Corps | Marine Forces command → MEF → division / wing / logistics group → regiment / group → battalion / squadron |
+| Air Force | MAJCOM → numbered air force → wing → group → squadron → flight |
+| Space Force | Field command → delta (mission, system, launch, base, or training) → squadron |
+| Coast Guard | Area → district → sector / air station / cutter |
+
+Strike-group make-up, ship assignments and unit locations below division / wing / delta are left out on the OPSEC line (no CENTCOM forward/contingency HQs; public peacetime fleet HQs, such as Bahrain, are allowed).
